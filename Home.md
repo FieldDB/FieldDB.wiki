@@ -1,10 +1,16 @@
 Welcome to the FieldLinguistics Database Project!
 
 # Description
+* Offline
+* HTML5
+* Teams and sharing corpora
+* Unicode
+
 
 # References 
- [[Similar Software]]
- [[Software which can be used for the Auto Glosser Module]]
+* [[Similar Software for Fieldlinguistics]]
+* [[Similar Software for sharing data]]
+* [[Software which can be used for the Auto Glosser Module]]
 # Funding
 
 # Team
