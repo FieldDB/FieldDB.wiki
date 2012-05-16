@@ -47,6 +47,7 @@ We have some small funding TBA
 This project is released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license, which is an very non-restrictive open source license which basically says you can adapt the software to any use you see fit.
 
 # The How and why
+ For more formal details, please see the [[System Requirements Specification]].
 
 * simple (cute design)
 * friendly (the software needs to be localizable, it will start in English, French and Spanish since we will be launching it in Guatemala)
