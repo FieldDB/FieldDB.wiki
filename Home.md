@@ -4,6 +4,11 @@ Welcome to the FieldLinguistics Database Project!
 
 The FieldLinguistics Database Project is aimed at providing fieldlinguists with an app where they can enter and store linguistic data, customized to the needs of fieldLinguists.  Out in the field with no internet? The application is suitable for offline use.  In a field methods class collaborating with other linguists? THe application is designed to make data syncable and sharable with your team members.  Recording your data? Drag and drop the audio file with the datum? Need to compute the semantic composition? You can add a field with the semantic details in lambda calculus.  
 
+# How to install
+* [Android Market/Google Play](https://play.google.com/store/search?q=fieldlinguistics&c=apps)
+* [Chrome Store](https://chrome.google.com/webstore/detail/niphooaoogiloklolkphlnhbbkdlfdlm?utm_source=chrome-ntp-icon)
+* [Online](http://fieldlinguist.com)
+
 Our basic requirements:
 * non proprietary
 * OpenSource
