@@ -9,26 +9,6 @@ The FieldLinguistics Database Project is aimed at providing fieldlinguists with 
 * [Chrome Store](https://chrome.google.com/webstore/detail/niphooaoogiloklolkphlnhbbkdlfdlm?utm_source=chrome-ntp-icon)
 * [Online](http://fieldlinguist.com)
 
-# Features:
-* non proprietary
-* OpenSource
-* Offline
-* HTML5
-* Unicode
-* OpenData enabled
-* Simple
-* Collaborative
-* make your own categories
-* Tags/keywords (e.g. antipassive)  
-* Designed for search
-* Runs on touch tablets (Android, iPad)
-* Drag and drop audio to attach audio to your data
-* IPA
-* Smart
-* Import .csv
-* Import ELAN
-
-
 # References 
 * [[Similar Software for Fieldlinguistics]]
 * [[Similar Software for sharing data]]
@@ -39,7 +19,6 @@ We have some small funding TBA
 
 
 # Team
-
 * Alan Bale (McGill, Concordia)
 * M.E. Cathcart (iLanguage Lab)
 * Gina Cook (iLanguage Lab)
@@ -53,14 +32,14 @@ We have some small funding TBA
 
 This project is released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license, which is an very non-restrictive open source license which basically says you can adapt the software to any use you see fit.
 
-# The How and why
+# Features
  For more formal details, please see the [[Software Requirements Specification]].
 
 * simple (cute design)
 * friendly (the software needs to be localizable, it will start in English, French and Spanish since we will be launching it in Guatemala)
 * collaborative (need teams and users)
 * make your own lines (have a design page so they can set their lines and add new ones, and change the order, and decide which lines are rare)
-* tags (have tags and be able to use the tags for search, mostly for "constructions" like "passives" or other things that  may or may not really exist but have been used in the literature.)
+* tags (have tags and be able to use the tags for search, mostly for "constructions" like "passives" or other things that  may or may not really exist but have been used in the literature. Can also be used for phonetic features such as coronal.)
 * search (progressive search, intersect and union search)
 * unicode (all the pages are unicode, technically all the input data will be unicode automatically. needs testing..)
 * offline (use local storage in the chrome extension, sync when the user clicks sync, in later iterations, try to sync in other ways)
