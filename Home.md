@@ -14,10 +14,6 @@ The FieldLinguistics Database Project is aimed at providing fieldlinguists with 
 * [[Similar Software for sharing data]]
 * [[Software which can be used for the Auto Glosser Module]]
 
-# Funding
-We have some small funding TBA
-
-
 # Team
 * Alan Bale (McGill, Concordia)
 * M.E. Cathcart (iLanguage Lab)
@@ -27,10 +23,6 @@ We have some small funding TBA
 * Yuliya Manyakina (Concordia)
 * Hisako Noguchi (Concordia)
 * Robert Henderson (UC Santa Cruz)
-
-# License 
-
-This project is released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license, which is an very non-restrictive open source license which basically says you can adapt the software to any use you see fit.
 
 # Features
  For more formal details, please see the [[Software Requirements Specification]].
@@ -57,3 +49,10 @@ This project is released under the [Apache 2.0](http://www.apache.org/licenses/L
 * [Module Tests](https://github.com/mecathcart/Drag-and-Drop-FieldLinguistics/tree/master/tests)
 
 [[Software Requirements Specification]]
+
+# Funding
+We have some small funding TBA
+
+# License 
+
+This project is released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license, which is an very non-restrictive open source license which basically says you can adapt the software to any use you see fit.
