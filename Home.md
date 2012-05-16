@@ -1,11 +1,6 @@
 Welcome to the FieldLinguistics Database Project!
 
-# Software Documentation
-
-[Software Design Document]
-
-[Software Requirements Specification]
-
+# Description
 # Funding
 
 # Team
@@ -18,3 +13,10 @@ Welcome to the FieldLinguistics Database Project!
 * Yuliya Manyakina (Concordia)
 * Hisako Noguchi (Concordia)
 * Robert Henderson (UC Santa Cruz)
+
+# Software Documentation
+
+[[Software Design Document]]
+* [Module Documentation](http://redmine.ilanguage.ca:8080/job/Drag-and-Drop-FieldLinguistics/javadoc/?)
+* [Module Tests](http://redmine.ilanguage.ca:8080/job/Drag-and-Drop-FieldLinguistics/)
+[[Software Requirements Specification]]
