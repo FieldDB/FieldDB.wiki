@@ -1,6 +1,6 @@
 The Software Design Document serves as a bridge between what the user wants the software to do, and what the developers need to program. 
 
-We are using Scrum development practices which focus on delivering something to the users every two weeks, and documenting our code using tests rather than static documents. 
+We are using Scrum development practices which focus on delivering something to the users every two weeks, and documenting our code using tests rather than a traditional Software Design Document (SDD).
 
 The software design is found in our Issue tracker. Each issue represents a user story or a feature, or a bug. The Issue tracker and our milestones are the best place to get an idea of what the software is designed to do. 
 
