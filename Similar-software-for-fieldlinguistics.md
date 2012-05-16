@@ -17,6 +17,12 @@ We have already talked about them but, let's use this wiki page to keep track of
 * Toolbox http://www.sil.org/computing/toolbox/
 * *  Benefits: Pretty easy to start using, has smart morphological glossing, can build towards a corpus, a grammar or a lexicon. All around, an excellent tool.
 * * Pitfalls: Runs only on Windows computers so cannot be shared on team with Mac users.
+*  FLEx / FieldWorks  is the new Toolbox: http://fieldworks.sil.org/flex/
+* * PC-only, not easy to collaborate with others. But not in the comments section of this page something called FieldWorks that is supposed to be broader?
+* FieldWorks aka FLEx
+* * Benefits: FieldWorks looks to be very comprehensive, and a good replacement for ToolBox. It runs on Linux but not as well as Windows. The bug tracker to be very informative of the types of bugs that we need to be ready to fix if we have users: http://linux.lsdev.sil.org/bugzilla/buglist.cgi?query_format=specific&order=relevance+desc&bug_status=__open__&product=FieldWorks&content=
+Good screen casts which explain how they have laid out the software:
+http://downloads.sil.org/FieldWorks/Movies/Demo%20Movies.html
 * FileMaker Pro http://linguistics.berkeley.edu/~jcgood/bifocal/FileMakerRev.html
 * * Benefits: customizable and programmable. Many departments/teams hired a programer to make it into a proper grammar building tool. Made by a company so its supported and maintained, and likely to continue to be supported and maintained. Seems to have a web publishing feature
 * * Pitfalls: long standing history, unicode is a new addition, proprietary format (although it seems to be e exportable in .csv)
