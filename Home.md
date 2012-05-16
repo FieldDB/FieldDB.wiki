@@ -9,7 +9,7 @@ The FieldLinguistics Database Project is aimed at providing fieldlinguists with 
 * [Chrome Store](https://chrome.google.com/webstore/detail/niphooaoogiloklolkphlnhbbkdlfdlm?utm_source=chrome-ntp-icon)
 * [Online](http://fieldlinguist.com)
 
-Our basic requirements:
+# Features:
 * non proprietary
 * OpenSource
 * Offline
