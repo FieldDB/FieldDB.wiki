@@ -26,7 +26,10 @@ Our basic requirements:
 * [[Similar Software for Fieldlinguistics]]
 * [[Similar Software for sharing data]]
 * [[Software which can be used for the Auto Glosser Module]]
+
 # Funding
+We have some small funding TBA
+
 
 # Team
 
@@ -38,6 +41,10 @@ Our basic requirements:
 * Yuliya Manyakina (Concordia)
 * Hisako Noguchi (Concordia)
 * Robert Henderson (UC Santa Cruz)
+
+# License 
+
+This project is released under the (Apache 2.0)[http://www.apache.org/licenses/LICENSE-2.0.html] license, which is an very non-restrictive open source license which basically says you can adapt the software to any use you see fit.
 
 # The How and why
 
