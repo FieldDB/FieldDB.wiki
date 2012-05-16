@@ -65,6 +65,8 @@ This project is released under the [Apache 2.0](http://www.apache.org/licenses/L
 # Software Documentation
 
 [[Software Design Document]]
+
 * [Module Documentation](http://redmine.ilanguage.ca:8080/job/Drag-and-Drop-FieldLinguistics/javadoc/?)
 * [Module Tests](http://redmine.ilanguage.ca:8080/job/Drag-and-Drop-FieldLinguistics/)
+
 [[Software Requirements Specification]]
