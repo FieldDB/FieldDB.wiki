@@ -26,5 +26,3 @@ Non-functional requirements are where most existing fieldinguistics database app
 * The system shall run on **touch devices** Touch tablets are one of the easiest tools to carry to the field, they have a long battery life, they can play videos or show images for the informant to elicit complicated contexts (such as quantification and scope), they permit recording audio and video and direct publishing to YouTube or other service. Android tablets are particularly easy to program and thus integrate the microphone directly into the database. 
 * The system shall be **smart** The system shall try to guess what users do most often, and automate the process for them. Most importantly, predictable glossing information should be automated. 
 
-
-# Features
