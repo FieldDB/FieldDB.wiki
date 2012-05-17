@@ -42,6 +42,7 @@ The FieldLinguistics Database Project is aimed at providing fieldlinguists with 
 * [[Similar Software for Fieldlinguistics]]
 * [[Similar Software for sharing data]]
 * [[Software which can be used for the Auto Glosser Module]]
+ 
 # Software Documentation
 
 [[Software Design Document]]
