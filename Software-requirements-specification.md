@@ -27,8 +27,8 @@ Non-functional requirements are where most existing fieldinguistics database app
 * The system shall be **smart** The system shall try to guess what users do most often, and automate the process for them. Most importantly, predictable glossing information should be automated. 
 
 
-// # Features
-// For more formal details, please see the [[Software Requirements Specification]].
+# Features
+For more formal details, please see the [[Software Requirements Specification]].
 
 * simple and easy on the eyes.
 * friendly (the software needs to be localizable, it will start in English, French and Spanish since we will be launching it in Guatemala)
