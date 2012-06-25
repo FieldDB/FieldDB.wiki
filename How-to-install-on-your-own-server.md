@@ -6,4 +6,4 @@ If you're on this page, you probably want to set up iField to run on your own se
 * Clone the project
 * type .startifield
 
-Everything should be running.
+Everything should be running. (More details TBA)
