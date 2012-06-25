@@ -11,6 +11,9 @@ Out in the field with no internet? The application is suitable for offline use. 
 * [Chrome Store](https://chrome.google.com/webstore/detail/niphooaoogiloklolkphlnhbbkdlfdlm?utm_source=chrome-ntp-icon)
 * [Online](http://fieldlinguist.com)
 
+# For server admins
+ * [[How to install on your own server]]
+
 # Functional Requirements
 
 Functional requirements put simply are buttons and features that do something for the user. 
