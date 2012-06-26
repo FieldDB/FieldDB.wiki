@@ -2,7 +2,9 @@ If you're on this page, you probably want to set up iField to run on your own se
 
 # Linux instructions
 
-* Install Node, NPM, Couch
+* Install node.js and NPM: Instructions here: http://nodejs.org/#download
+* Install CouchDB: Instructions here: http://guide.couchdb.org/draft/source.html
+* Install Redis : Instructions here: https://github.com/iLanguage/iField/issues/211#issuecomment-6562866
 * Clone the project
 * type .startifield
 
