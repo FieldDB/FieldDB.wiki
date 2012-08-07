@@ -8,6 +8,10 @@ If you're on this page, you probably want to set up iField to run on your own se
 * Clone the project 
 * Turn on CouchDB
 * Turn on MongoDB
-* type .startifield
+ $ cd ~/Downloads/mongodb-osx-x86_64-2.0.6/bin/ 
+ $ sudo ./mongod
+* Turn on iField
+ $ cd ~/Downloads/iField
+ $ bash startifield
 
 Everything should be running. (More details TBA)
