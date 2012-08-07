@@ -4,8 +4,10 @@ If you're on this page, you probably want to set up iField to run on your own se
 
 * Install node.js and NPM: Instructions here: http://nodejs.org/#download
 * Install CouchDB: Instructions here: http://guide.couchdb.org/draft/source.html
-* Install Redis : Instructions here: https://github.com/iLanguage/iField/issues/211#issuecomment-6562866
-* Clone the project
+* Install MongoDB: Instructions here: http://www.mongodb.org/downloads
+* Clone the project 
+* Turn on CouchDB
+* Turn on MongoDB
 * type .startifield
 
 Everything should be running. (More details TBA)
