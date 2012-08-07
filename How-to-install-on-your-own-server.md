@@ -26,7 +26,7 @@ If you just want to use it, you can [use the version on the server that we set u
 * Turn on MongoDB
 <pre>
  $ cd ~/Downloads/mongodb-osx-x86_64-2.0.6/bin/ 
- $ sudo ./mongod
+ $ sudo ./mongod &
 </pre>
 * Turn on iField
 <pre>
