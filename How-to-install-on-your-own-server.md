@@ -7,7 +7,10 @@ If you're on this page, you probably want to set up iField to run on your own se
 * Install MongoDB: Instructions here: http://www.mongodb.org/downloads
 * Clone the project 
 * Install the project's dependancies
-
+<pre>
+ $ cd ~/Downloads/iField
+ $ npm install
+</pre>
 ## How to turn it on
 * Turn on CouchDB
 <pre>
@@ -23,4 +26,7 @@ If you're on this page, you probably want to set up iField to run on your own se
  $ cd ~/Downloads/iField
  $ bash startifield
 </pre>
-Everything should be running. (More details TBA)
+
+Everything should be running, open your browser at [https://localhost:3001 ](https://localhost:3001 ) 
+
+(More details TBA, email us if you have questions)
