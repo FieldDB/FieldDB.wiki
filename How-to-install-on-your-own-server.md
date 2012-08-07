@@ -7,6 +7,9 @@ If you're on this page, you probably want to set up iField to run on your own se
 * Install MongoDB: Instructions here: http://www.mongodb.org/downloads
 * Clone the project 
 * Turn on CouchDB
+<pre>
+(On Mac, open the CouchDB App)
+</pre>
 * Turn on MongoDB
 <pre>
  $ cd ~/Downloads/mongodb-osx-x86_64-2.0.6/bin/ 
