@@ -10,11 +10,13 @@ If you're on this page, you probably want to set up iField to run on your own se
 * Turn on MongoDB
 <code>
  $ cd ~/Downloads/mongodb-osx-x86_64-2.0.6/bin/ 
+
  $ sudo ./mongod
 </code>
 * Turn on iField
 <code>
  $ cd ~/Downloads/iField
+
  $ bash startifield
 </code>
 Everything should be running. (More details TBA)
