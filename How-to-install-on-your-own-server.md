@@ -8,7 +8,7 @@ If you're on this page, you probably want to set up iField to run on your own se
 * Clone the project 
 * Turn on CouchDB
 <pre>
-(On Mac, open the CouchDB App)
+(On Mac, open the CouchDB App in the Applications folder)
 </pre>
 * Turn on MongoDB
 <pre>
