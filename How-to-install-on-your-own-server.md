@@ -1,6 +1,6 @@
 If you're on this page, you probably want to set up iField to run on your own servers. If you just want to use it, you can [use the version on the server that we set up for you](http://ifield.fieldlinguist.com).
 
-# Linux/Mac How to install instructions
+## Linux/Mac How to install instructions
 
 * Install node.js and NPM: Instructions here: http://nodejs.org/#download
 * Install CouchDB: Instructions here: http://guide.couchdb.org/draft/source.html
