@@ -9,6 +9,7 @@ If you just want to use it, you can [use the version on the server that we set u
 * Install MongoDB: Instructions here: http://www.mongodb.org/downloads
 * Clone the project 
 <pre>
+ $ cd ~/Downloads
  $ git clone https://github.com/iLanguage/iField.git
 </pre>
 * Install the project's dependancies
