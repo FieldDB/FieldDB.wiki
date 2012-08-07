@@ -13,6 +13,7 @@ If you just want to use it, you can [use the version on the server that we set u
  $ cd ~/Downloads/iField
  $ npm install
 </pre>
+
 ## How to turn it on
 * Turn on CouchDB
 <pre>
@@ -32,3 +33,28 @@ If you just want to use it, you can [use the version on the server that we set u
 Everything should be running, open your browser at [https://localhost:3001 ](https://localhost:3001 ) 
 
 (More details TBA, email us if you have questions)
+
+## Windows How to install instructions
+
+* Install node.js and NPM: Instructions here: http://nodejs.org/#download
+* Install CouchDB: Instructions here: http://guide.couchdb.org/draft/source.html
+* Install MongoDB: Instructions here: http://www.mongodb.org/downloads
+* Clone the project 
+* Install the project's dependancies
+<pre>
+  (Details TBA, we have never ran Node on Windows, but it is possible)
+</pre>
+
+## Windows How to turn it on 
+* Turn on CouchDB
+<pre>
+(Details TBA, we have never ran Couchdb on Windows, but it is possible)
+</pre>
+* Turn on MongoDB
+<pre>
+ (Details TBA, we have never ran Mongodb on Windows, but it is possible)
+</pre>
+* Turn on iField
+<pre>
+ (Details TBA, we have never ran Node on Windows, but it is possible)
+</pre>
