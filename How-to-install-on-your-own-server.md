@@ -46,19 +46,19 @@ Everything should be running, open your browser at [https://localhost:3001 ](htt
 * Clone the project 
 * Install the project's dependancies
 <pre>
-  (Details TBA, we have never ran Node on Windows, but it is possible)
+  (Details TBA, we have never ran Node on Windows, but it is possible. If you figure it out, let us know.)
 </pre>
 
 ## Windows How to turn it on 
 * Turn on CouchDB
 <pre>
-(Details TBA, we have never ran Couchdb on Windows, but it is possible)
+(Details TBA, we have never ran Couchdb on Windows, but it is possible. If you figure it out, let us know.)
 </pre>
 * Turn on MongoDB
 <pre>
- (Details TBA, we have never ran Mongodb on Windows, but it is possible)
+ (Details TBA, we have never ran Mongodb on Windows, but it is possible. If you figure it out, let us know.)
 </pre>
 * Turn on iField
 <pre>
- (Details TBA, we have never ran Node on Windows, but it is possible)
+ (Details TBA, we have never ran Node on Windows, but it is possible. If you figure it out, let us know.)
 </pre>
