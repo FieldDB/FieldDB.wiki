@@ -32,12 +32,12 @@ If you just want to use it, you can [use the version on the server that we set u
 <pre>
 $ nano /Users/sally_smith/Library/Application\ Support/CouchDB/etc/couchdb/local.ini 
 
-[deamons]
+[daemons]
 httpsd = {couch_httpd, start_link, [https]}
 
 [ssl]
-cert_file = /Users/sally_smith/Documents/iField/ifield.crt
-key_file = /Users/sally_smith/DOcuments/iField/ifield.key
+cert_file = /Users/hisako/Documents/iField/ifield.crt
+key_file = /Users/hisako/Documents/iField/ifield.key
 </pre>
 
 ## How to turn it on
