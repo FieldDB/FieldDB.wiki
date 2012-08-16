@@ -7,6 +7,13 @@ If you just want to use it, you can [use the version on the server that we set u
 * Install node.js and NPM: Instructions here: http://nodejs.org/#download
 * Install CouchDB: Instructions here: http://couchdb.apache.org/
 * Install MongoDB: Instructions here: http://www.mongodb.org/downloads
+* * Move the folder to Applications (on Mac)
+* * Create a database directory
+<pre>
+ $ sudo mkdir /data
+ $ sudo mkdir /data/db
+</pre>
+
 * Clone the project 
 <pre>
  $ cd ~/Downloads
@@ -25,7 +32,7 @@ If you just want to use it, you can [use the version on the server that we set u
 </pre>
 * Turn on MongoDB
 <pre>
- $ cd ~/Downloads/mongodb-osx-x86_64-2.0.6/bin/ 
+ $ cd /Applications/mongodb-osx-x86_64-2.0.6/bin/ 
  $ sudo ./mongod &
 </pre>
 * Turn on iField
