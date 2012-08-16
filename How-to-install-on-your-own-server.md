@@ -5,7 +5,7 @@ If you just want to use it, you can [use the version on the server that we set u
 ## Linux/Mac How to install instructions
 
 * Install node.js and NPM: Instructions here: http://nodejs.org/#download
-* Install CouchDB: Instructions here: http://www.couchbase.com/download
+* Install CouchDB: Instructions here: http://couchdb.apache.org/
 * Install MongoDB: Instructions here: http://www.mongodb.org/downloads
 * Clone the project 
 <pre>
