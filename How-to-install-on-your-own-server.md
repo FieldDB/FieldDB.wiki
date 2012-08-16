@@ -25,6 +25,21 @@ If you just want to use it, you can [use the version on the server that we set u
  $ ./install
 </pre>
 
+## How to configure CouchDB
+* Create an administrator user name and a password and save them in your lib/couchkeys.js
+* Set up https 
+
+<pre>
+$ nano /Users/sally_smith/Library/Application\ Support/CouchDB/etc/couchdb/local.ini 
+
+[deamons]
+httpsd = {couch_httpd, start_link, [https]}
+
+[ssl]
+cert_file = /Users/sally_smith/Documents/iField/ifield.crt
+key_file = /Users/sally_smith/DOcuments/iField/ifield.key
+</pre>
+
 ## How to turn it on
 * Turn on CouchDB
 <pre>
@@ -33,12 +48,16 @@ If you just want to use it, you can [use the version on the server that we set u
 * Turn on MongoDB
 <pre>
  $ cd /Applications/mongodb-osx-x86_64-2.0.6/bin/ 
- $ sudo ./mongod &
+ $ sudo ./mongod 
+ ....
+ waiting for connections on port 27017
 </pre>
 * Turn on iField
 <pre>
  $ cd ~/Downloads/iField
- $ bash startifield
+ $ node app.js
+ ....
+ Listening on 3001
 </pre>
 
 Everything should be running, open your browser at [https://localhost:3001 ](https://localhost:3001 ) 
