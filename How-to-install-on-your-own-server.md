@@ -15,7 +15,7 @@ If you just want to use it, you can [use the version on the server that we set u
 * Install the project's dependancies
 <pre>
  $ cd ~/Downloads/iField
- $ npm install
+ $ ./install
 </pre>
 
 ## How to turn it on
