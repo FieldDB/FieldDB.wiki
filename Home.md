@@ -1,14 +1,27 @@
-Welcome to the FieldLinguistics Database Project!
+iField: An offline/online fieldlinguistics database which adapts to its user's I-Language.
+
+### Welcome to the iField Project Community Wiki!
+
+This wiki is a place where anyone can share links, recipes, guides with other iField users. [[How to edit the wiki]]
 
 # Description
 
-The FieldLinguistics Database Project is aimed at providing fieldlinguists with an app where they can enter and store linguistic data, customized to the needs of fieldlinguists. 
+# What is iField?
+iField is a free, open source project developed collectively by field linguists and software developers to use the latest BigData and Cloud technology to make a modular, user-friendly app which can be used to collect, search and share your data.
 
-Out in the field with no internet? The application is suitable for offline use. In a field methods class collaborating with other linguists? The application is designed to make data syncable and sharable with your team members. Recording your data? Drag and drop the audio file with the datum, or record it directly into the datum if you are using the Android app. Need to compute the semantic composition? You can add a field with the semantic details in lambda calculus. There are many more features, in a very simple and intuitive interface, designed for linguists, by linguists with software engineering experience.
+# Who can I use iField with?
+* iField is a Chrome app, which means it works on Windows, Mac, Linux, Android, iPad, and also offline.
+* Multiple collaborators can add to the same corpus, and you can encrypt any piece of data, keep it private within your corpus, or make it public to share with the community and other researchers.
 
-# How to install
-* Android, iPad, Windows, Mac, Linux: [Chrome Store](https://chrome.google.com/webstore/detail/niphooaoogiloklolkphlnhbbkdlfdlm?utm_source=chrome-ntp-icon)
-* [Online](http://fieldlinguist.com)
+# How can iField save me time?
+iField uses machine learning and computational linguistics to adapt to your existing organization of the data which you import and predict how to gloss it. iField already supports import and export of many common formats, including ELAN, Praat, Toolbox, FLEx, Filemaker Pro, LaTeX, xml, csv and more, but if you have another format you'd like to import or export, Contact Us.
+
+# What are the principles behind iField?
+We designed iField from the ground up to be user-friendly, but also to conform to EMELD and DataOne best practices on formatting, archiving, open access, and security. For more information, see the data management sections of our white paper. We vow never to use your private data, you can find out more in our privacy policy.
+
+# Install
+
+To find out more about iField's features and to install it, visit its website at [http://fieldlinguist.com](http://fieldlinguist.com)
 
 # For server admins
  * [[How to install on your own server]]
@@ -24,10 +37,9 @@ Functional requirements put simply are buttons and features that do something fo
 * The system shall **import .csv**
 * The system shall **import ELAN**
 
-
 # Non-Functional Requirements
 
-Non-functional requirements put simply are overarching considerations which affect the software architecture. Non-functional requirements are where most existing field linguistics/corpus linguistics database applications fall short.
+Non-functional requirements put simply, are overarching considerations which affect the software architecture. Non-functional requirements are where most existing field linguistics/corpus linguistics database applications fall short.
 
 * The system shall be **user friendly**.
 * The system shall be **cute** so that the users feel like entering data, instead of procrastinating.
@@ -35,18 +47,18 @@ Non-functional requirements put simply are overarching considerations which affe
 * The system shall be **OpenData enabled.** Corpora often contain sensitive information, informant stories and other information which must be kept confidential. Having confidential data in plain text in a corpus forces the entire corpus to be kept confidential. The system shall encrypt confidential data and store the data in the corpus encrypted. To access the plain text the user must log in and use their password to decrypt the data. This design has important ramifications for exporting data, and for editing the data outside the app. 
 * The system shall be **Non-Proprietary.** The data must be exportable in non-proprietary formats such as XML or JSON to be sure that users can migrate their data to other systems and do as they see fit.
 * The system shall be **trustable.** The system shall not provide access to private data to anyone, not even the developers of the software. Your data is your data.
-* The system shall work **offine.** Running a webapp offline has important consequences for how data is stored, and how data is retrieved, and how much data can be used while offline. Most browsers have limits on the amount of data a webapp can store offline. By delivering a version of the app in a Chrome Extension (which has permission to have unlimited storage) the user will be able to have a significant portion of their data at their finger tips, whether in the Metro, in the field, in a park or in a country where wifi is not common, which is commonly the case for where we do our field work.
-* The system shall run on **Mac, Linux, Windows** computers. By providing the app as installable Chrome Extensions, the app will run on all platforms, Mac, Linux and Windows, as well as Chrome Books. 
+* The system shall work **offine.** Running a webapp offline has important consequences for how data is stored, and how data is retrieved, and how much data can be used while offline. Most browsers have limits on the amount of data a webapp can store offline. By delivering a version of the app in a Chrome App (which has permission to have unlimited storage) the user will be able to have a significant portion of their data at their finger tips, whether in the metro, in the field, in a park or in a country where wifi is not common, which is commonly the case for where we do our field work.
+* The system shall run on **Mac, Linux, Windows** computers. By providing the app as an installable Chrome Extension, the app will run on all platforms, Mac, Linux and Windows, as well as Chrome Books. 
 * The system shall be **OpenSource**. Being OpenSource allows departments to install and customize the database app for their needs without worry that the company behind the software will disappear or stop maintaining the software. In addition, OpenSourcing the software on GitHub allows linguists with scripting/programming experience to contribute back to the software to make it more customized to their needs and their language typologies or linguistics research areas.
-* The system shall store data in **Unicode**. Encoding problems and loosing our data should be behind us in the days of unicode, however many existing fieldlinguistics databases were built in programming languages that didn't support unicode, so the unicode support is dangerously fragile.
-* The system shall be **simple**. The system is not designed to replace advanced field linguistics databases, or corpus linguistics databases. It is designed to replace Word Documents or LaTeX documents, which is a very common way fieldlinguists store data because it requires no training, doesn't require a complicated set-up for data categories,  and takes no time to add new categories.
-* The system shall be **theory free**. The system will not include categories or linguistic frameworks or theoretical constructs that must be tied to the data, however the system will make it possible for the team to set their own categories and thus tie the specific theoretical constructs they are investigating to their data. This is a different approach to many corpus databases which are motivated by typologies and language counting which place a large data-entry burden on the user, rather than letting the user gradually constrain their data entry conventions over time.
-* The system shall be **collaborative** The system shall have users and teams, and permissions for corpora which will ensure that data can be safely shared and edited by multiple users.  The corpus will be versioned so that users can track changes and revert mistakes.
-* The system shall run on **touch devices** Touch tablets are one of the easiest tools to carry to the field, they have a long battery life, they can play videos or show images for the informant to elicit complicated contexts (such as quantification and scope), they permit recording audio and video and direct publishing to YouTube or other service. Android tablets are particularly easy to program and integrate the microphone directly into the database. 
-* The system shall be **smart** The system shall try to guess what users do most often, and automate the process for them. Most importantly, predictable glossing information should be automated.
-
+* The system shall store data in **Unicode**. Encoding problems and loosing our data should be behind us in the days of unicode, however many existing fieldlinguistics databases were built in programming languages that didn't support unicode, so the unicode support is dangerously fragile. We want 100% unicode.
+* The system shall be **simple**. The system is not designed to replace advanced field linguistics databases, or corpus linguistics databases. It is designed to replace Word Documents or LaTeX documents, which is a very common way fieldlinguists store data because it requires training, doesn't require a complicated set-up for data categories,  and takes no time to add new categories.
+* The system shall be **theory free**. The system will not include categories or linguistic frameworks or theoretical constructs that must be tied to the data, however the system will make it possible for the team to set their own categories and thus tie the specific theoretical constructs they are investigating to their data. This is a different approach to many corpus databases which are motivated by typologies and language counting which place a large data-entry burden on the user, rather than letting the user gradually constrain their data entry conventions over time as they get more data, and as their analysis of the data changes.
+* The system shall be **collaborative** The system shall have users and teams, and permissions for corpora which will ensure that data can be safely shared and edited by multiple users. The corpus will be versioned so that users can track changes and revert mistakes.
+* The system shall run on **touch devices** Touch tablets are one of the easiest tools to carry to the field, they have a long battery life, they can play videos or show images for the language consultant to elicit complicated contexts (such as quantification and scope), they permit recording audio and video and direct publishing to YouTube or other service. Android tablets are particularly easy to program and integrate the microphone directly into the database. 
+* The system shall be **smart** The system shall try to guess what users do most often, and automate the process for them. Most importantly, predictable glossing information should be automated as much as possible.
 
 # Team
+
 * Alan Bale (McGill, Concordia)
 * M.E. Cathcart (iLanguage Lab LTD)
 * Gina Cook (iLanguage Lab LTD)
@@ -58,20 +70,20 @@ Non-functional requirements put simply are overarching considerations which affe
 
 
 # References 
+
 * [[Similar Software for Fieldlinguistics]]
 * [[Similar Software for sharing data]]
 * [[Software which can be used for the Auto Glosser Module]]
  
 # Software Documentation
 
-[[Software Design Document]]
-
+* [[Software Design Document]]
 * [Module Documentation](http://redmine.ilanguage.ca:8080/job/Drag-and-Drop-FieldLinguistics/javadoc/?)
-* [Module Tests](https://github.com/mecathcart/Drag-and-Drop-FieldLinguistics/tree/master/tests)
-
-[[Software Requirements Specification]]
+* [Module Tests](https://github.com/iLanguage/iField/tree/master/tests)
+* [[Software Requirements Specification]]
 
 # Funding
+
 We have some small funding TBA
 
 # License 
