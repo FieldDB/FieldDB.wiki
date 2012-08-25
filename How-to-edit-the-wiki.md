@@ -10,5 +10,5 @@ There are a few ways to edit the wiki:
 ### Become a project member (takes a bit longer because we have to approve you):
 
 * Sign up for GitHub (always free for open source)
-* [create an issue asking us to add you to the project](https://github.com/iLanguage/iField/issues/new), please tell us why you want to be added to the project. We will probably ask you who you are, although linguistics is a small world and chances are we probably already know you so we will just add you to the members.
+* [create an issue asking us to add you to the project](https://github.com/iLanguage/iField/issues/new), please tell us why you want to be added to the project. We will probably ask you who you are, although linguistics is a small world and chances are we probably already know you so we will just add you.
 * After we add you can [edit the wiki directly](https://github.com/iLanguage/iField/wiki/) :)
