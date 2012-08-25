@@ -4,8 +4,6 @@ iField: An offline/online fieldlinguistics database which adapts to its user's I
 
 This wiki is a place where anyone can share links, recipes, guides with other iField users. [[How to edit the wiki]]
 
-# Description
-
 # What is iField?
 iField is a free, open source project developed collectively by field linguists and software developers to use the latest BigData and Cloud technology to make a modular, user-friendly app which can be used to collect, search and share your data.
 
