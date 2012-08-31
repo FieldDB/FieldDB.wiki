@@ -1,25 +1,25 @@
-iField: An offline/online fieldlinguistics database which adapts to its user's I-Language.
+Fieldlinguist's iField: An offline/online fieldlinguistics database which adapts to its user's I-Language.
 
-### Welcome to the iField Project Community Wiki!
+### Welcome to the Fieldlinguist's iField Project Community Wiki!
 
-This wiki is a place where anyone can share links, recipes, guides with other iField users. [[How to edit the wiki]]
+This wiki is a place where anyone can share links, recipes, guides with other Fieldlinguist's iField users. [[How to edit the wiki]]
 
-# What is iField?
-iField is a free, open source project developed collectively by field linguists and software developers to use the latest BigData and Cloud technology to make a modular, user-friendly app which can be used to collect, search and share your data.
+# What is Fieldlinguist's iField?
+Fieldlinguist's iField is a free, open source project developed collectively by field linguists and software developers to use the latest BigData and Cloud technology to make a modular, user-friendly app which can be used to collect, search and share your data.
 
-# Who can I use iField with?
-* iField is a Chrome app, which means it works on Windows, Mac, Linux, Android, iPad, and also offline.
+# Who can I use Fieldlinguist's iField with?
+* Fieldlinguist's iField is a Chrome app, which means it works on Windows, Mac, Linux, Android, iPad, and also offline.
 * Multiple collaborators can add to the same corpus, and you can encrypt any piece of data, keep it private within your corpus, or make it public to share with the community and other researchers.
 
-# How can iField save me time?
-iField uses machine learning and computational linguistics to adapt to your existing organization of the data which you import and predict how to gloss it. iField already supports import and export of many common formats, including ELAN, Praat, Toolbox, FLEx, Filemaker Pro, LaTeX, xml, csv and more, but if you have another format you'd like to import or export, Contact Us.
+# How can Fieldlinguist's iField save me time?
+Fieldlinguist's iField uses machine learning and computational linguistics to adapt to your existing organization of the data which you import and predict how to gloss it. iField already supports import and export of many common formats, including ELAN, Praat, Toolbox, FLEx, Filemaker Pro, LaTeX, xml, csv and more, but if you have another format you'd like to import or export, Contact Us.
 
-# What are the principles behind iField?
+# What are the principles behind Fieldlinguist's iField?
 We designed iField from the ground up to be user-friendly, but also to conform to EMELD and DataOne best practices on formatting, archiving, open access, and security. For more information, see the data management sections of our white paper. We vow never to use your private data, you can find out more in our privacy policy.
 
 # Install
 
-To find out more about iField's features and to install it, visit its website at [http://fieldlinguist.com](http://fieldlinguist.com)
+To find out more about the features and to install it, visit its website at [http://fieldlinguist.com](http://fieldlinguist.com)
 
 # For server admins
  * [[How to install on your own server]]
@@ -58,14 +58,12 @@ Non-functional requirements put simply, are overarching considerations which aff
 # Team
 
 * Alan Bale (McGill, Concordia)
-* M.E. Cathcart (iLanguage Lab LTD)
+* M.E. Cathcart (U Delaware)
 * Gina Cook (iLanguage Lab LTD)
 * Jessica Coon (McGill)
 * Theresa Deering (iLanguage Lab LTD)
-* Yuliya Manyakina (Concordia)
+* Yuliya Manyakina (Concordia, Stony Brook)
 * Hisako Noguchi (Concordia)
-* Robert Henderson (UC Santa Cruz)
-
 
 # References 
 
