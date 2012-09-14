@@ -38,28 +38,7 @@ The install script creates a directory (folder) named "ifieldworkspace" and in t
 
 
 
-## Linux/Mac How to install instructions
 
-* Install node.js and NPM: Instructions here: http://nodejs.org/#download
-* Install CouchDB: Instructions here: http://couchdb.apache.org/
-* Install MongoDB: Instructions here: http://www.mongodb.org/downloads
-* * Move the folder to Applications (on Mac)
-* * Create a database directory
-<pre>
- $ sudo mkdir /data
- $ sudo mkdir /data/db
-</pre>
-
-* Clone the project 
-<pre>
- $ cd ~/Downloads
- $ git clone https://github.com/iLanguage/iField.git
-</pre>
-* Install the project's dependancies
-<pre>
- $ cd ~/Downloads/iField
- $ ./install
-</pre>
 
 ## How to configure CouchDB
 * Create an administrator user name and a password and save them in your lib/couchkeys.js
@@ -81,20 +60,7 @@ key_file = /Users/hisako/Documents/iField/ifield.key
 <pre>
 (On Mac, open the CouchDB App in the Applications folder)
 </pre>
-* Turn on MongoDB
-<pre>
- $ cd /Applications/mongodb-osx-x86_64-2.0.6/bin/ 
- $ sudo ./mongod 
- ....
- waiting for connections on port 27017
-</pre>
-* Turn on iField
-<pre>
- $ cd ~/Downloads/iField
- $ node app.js
- ....
- Listening on 3001
-</pre>
+
 
 Everything should be running, open your browser at [https://localhost:3001 ](https://localhost:3001 ) 
 
