@@ -1,6 +1,42 @@
-If you're on this page, you probably want to set up iField to run on your own department's server(s). 
+If you're on this page, you probably want to set up iField to run on your own server. 
 
-If you just want to use it, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
+If you just want to use the app, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
+
+## Server requirement (Linux and Mac, (Windows TBA)) 
+
+You need to have either Mac or Linux with the following installed:
+* C++ compiler
+* Git
+* Praat (to run Prosody Aligner. If you don't user Prosody Aligner you don't need Praat) 
+* HTK (to run Prosody Aligner. If you don't user Prosody Aligner you don't need HTK)
+* ffmpeg
+* sox
+* LaTeX
+* CouchDB
+* ports 3001, 6984, 8136, 8146 open
+
+If your server doesn't have C++ compiler or Git installed, the install script will ask you to install it/them. 
+
+## How to install  
+
+There are two install scripts in our [repository,] (https://github.com/OpenSourceFieldlinguistics/iField) one for Linux, one for Mac. Choose the relevant script for your machine. 
+
+* Open the script file and click Raw. Copy the URL. 
+* Open a terminal window and go to the folder where you want to install the app. Then type "wget" and paste the URL. It should look like this (here we are installing on Linux server): 
+
+<pre>
+ $ wget https://raw.github.com/OpenSourceFieldlinguistics/iField/master/install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh
+</pre>
+
+* To run the script type "bash" then the script file name: 
+
+<pre>
+ $ bash install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh
+</pre>  
+
+The install script creates a directory (folder) named "ifieldworkspace" and in there downloads and installs Mongo database, Node and the app itself.  
+
+
 
 ## Linux/Mac How to install instructions
 
