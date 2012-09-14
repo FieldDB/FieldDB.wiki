@@ -34,10 +34,7 @@ There are two install scripts in our [repository,] (https://github.com/OpenSourc
  $ bash install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh
 </pre>  
 
-The install script creates a directory (folder) named "ifieldworkspace" and in there downloads and installs Mongo database, Node and the app itself.  
-
-
-
+The install script creates a directory (folder) named "ifieldworkspace" and in there downloads and installs Mongo database, Node and the app itself. The script also turns them on.  
 
 
 ## How to configure CouchDB
