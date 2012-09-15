@@ -17,6 +17,7 @@ You need to have following installed:
 http://nodejs.org/dist/v0.6.19/node-v0.6.19.pkg
 </code>
 * Git version control software to download the code and let you keep it updated.
+
 <code>
 http://git-scm.com/download/mac
 </code>
