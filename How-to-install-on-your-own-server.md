@@ -1,16 +1,16 @@
-If you're on this page, you probably want to set up iField to run on your own server. 
+If you're on this page, you probably want to rebrand and set up FieldDB to run on your own server. 
 
-If you just want to use the app, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
+If you just want to use the app to enter data, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
 
-## Server requirement (Linux and Mac, (Windows TBA)) 
+## Server requirement (Linux and Mac) 
 
 You need to have either Mac or Linux with the following installed:
 * C++ compiler
 * Git
-* Praat (to run Prosody Aligner. If you don't user Prosody Aligner you don't need Praat) 
-* HTK (to run Prosody Aligner. If you don't user Prosody Aligner you don't need HTK)
-* ffmpeg
-* sox
+* Praat (to run the ProsodyLab's Aligner or the Language Learning Android App maker. If you don't plan to let users build language learning apps, or auto-generate audio transcriptions you don't need Praat) 
+* HTK (to run the ProsodyLab's Aligner. If you don't use Prosody Aligner you don't need HTK)
+* ffmpeg (to run the ProsodyLab's Aligner or the Language Learning Android App maker. If you don't plan to let users build language learning apps, or auto-generate audio transcriptions you don't need FFMpeg) 
+* sox (to run the ProsodyLab's Aligner or the Language Learning Android App maker. If you don't plan to let users build language learning apps, or auto-generate audio transcriptions you don't need Sox) 
 * LaTeX
 * CouchDB
 * ports 3001, 6984, 8136, 8146 open
@@ -19,55 +19,49 @@ If your server doesn't have C++ compiler or Git installed, the install script wi
 
 ## How to install  
 
-There are two install scripts in our [repository,] (https://github.com/OpenSourceFieldlinguistics/iField) one for Linux, one for Mac. Choose the relevant script for your machine. 
+There are two install scripts in our [repository,] (https://github.com/OpenSourceFieldlinguistics/FieldDB) one for Linux, one for Mac. Choose the relevant script for your machine. If the scripts dont work on your machine, more details of the substeps for each substep are in the comments of the provided scripts, leave us a note in our issue tracker if you have questions. 
 
-* Open the script file and click Raw. Copy the URL. 
-* Open a terminal window and go to the folder where you want to install the app. Then type "wget" and paste the URL. It should look like this (here we are installing on Linux server): 
+* [Mac developer script](https://raw.github.com/OpenSourceFieldlinguistics/FieldDB/master/install_mac_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh)
+<code>
+$ curl -O --retry 999 --retry-max-time 0 -C - https://raw.github.com/OpenSourceFieldlinguistics/FieldDB/master/install_mac_download_and_set_up_fielddb_servers_for_new_developers_quick_start.sh
+$ bash install_mac_download_and_set_up_fielddb_servers_for_new_developers_quick_start.sh
+</code>
+* [Linux developer script](https://raw.github.com/OpenSourceFieldlinguistics/FieldDB/master/install_linux_download_and_set_up_fielddb_servers_for_new_developers_quick_start.sh) 
+<code>
+$ wget https://raw.github.com/OpenSourceFieldlinguistics/FieldDB/master/install_linux_download_and_set_up_fielddb_servers_for_new_developers_quick_start.sh
+$ bash install_linux_download_and_set_up_fielddb_servers_for_new_developers_quick_start.sh
+</code>
+  
+The install script creates a directory (folder) named "fielddbworkspace" and in there downloads and installs Mongo database, Node the authentication service, the web server and the core client code. The script also tests your set up by turning on the auth service.  
 
-<pre>
- $ wget https://raw.github.com/OpenSourceFieldlinguistics/iField/master/install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh
-</pre>
+## Get security certificates for your domain
 
-* To run the script type "bash" then the script file name: 
-
-<pre>
- $ bash install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh
-</pre>  
-
-The install script creates a directory (folder) named "ifieldworkspace" and in there downloads and installs Mongo database, Node and the app itself. The script also turns them on.  
-
-
-## How to configure CouchDB
-* Create an administrator user name and a password and save them in your lib/couchkeys.js
-* Set up https 
-
-<pre>
-$ nano /Users/sally_smith/Library/Application\ Support/CouchDB/etc/couchdb/local.ini 
-
-[daemons]
-httpsd = {couch_httpd, start_link, [https]}
-
-[ssl]
-cert_file = /Users/hisako/Documents/iField/ifield.crt
-key_file = /Users/hisako/Documents/iField/ifield.key
-</pre>
+* You can get free certificates here: TBA
+* Save them as fielddb_production.key fielddb_production.cert in $HOME/fielddbworkspace/
+* Then run the script we provide to "install" your certificates on the webservices.
+<code>
+$ TBA
+</code>
 
 ## How to turn it on
-* Turn on CouchDB
-<pre>
-(On Mac, open the CouchDB App in the Applications folder)
-</pre>
 
+* Run the script we provide
+<code>
+$ TBA
+</code>
+* Set up a crontab if you want the fielddb services to turn on when the machine reboots
+<code>
+$ TBA
+</code>
 
 Everything should be running, open your browser at [https://localhost:3001 ](https://localhost:3001 ) 
 
-(More details TBA, email us if you have questions)
 
 ## Windows How to install instructions
 
-We don't reccomend developing on Windows. If you have experience developing on Windows you can probably figure it out yourself by looking at the [Linux script](https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh) it has comments which tell you what it is doing. If you want to develop on Windows, and you have never developed software before we reccomend using [Ubuntu Linux](http://www.ubuntu.com/download) it is quite user friendly.
+We don't reccomend developing or running a production server on Windows. If you have experience developing on Windows you can probably figure it out yourself by looking at the [Linux script](https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh) it has comments which tell you what it is doing. If you want to develop on Windows, and you have never developed software before, we recommend not trying to learn how to develop on Windows since most instructions for the software FieldDB uses, are for a variety of Linux or Mac. You can try using [Ubuntu Linux](http://www.ubuntu.com/download) it is quite user friendly.
 
-
+### A rough outline of the steps:
 
 * Install node.js and NPM: Instructions here: http://nodejs.org/#download
 * Install CouchDB: Instructions here: http://guide.couchdb.org/draft/source.html
@@ -87,7 +81,7 @@ We don't reccomend developing on Windows. If you have experience developing on W
 <pre>
  (Details TBA, we have never ran Mongodb on Windows, but it is possible. If you figure it out, let us know.)
 </pre>
-* Turn on iField
+* Turn on FieldDB
 <pre>
  (Details TBA, we have never ran Node on Windows, but it is possible. If you figure it out, let us know.)
 </pre>
