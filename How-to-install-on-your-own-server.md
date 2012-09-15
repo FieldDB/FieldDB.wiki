@@ -2,18 +2,57 @@ If you're on this page, you probably want to rebrand the Chrome Extension and se
 
 If you just want to use the app to enter data, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
 
-## Server requirement (Linux and Mac) 
+## Server requirements (Linux or Mac) 
 
-You need to have either Mac or Linux with the following installed:
-* C++ compiler
-* Git
-* Praat (to run the ProsodyLab's Aligner or the Language Learning Android App maker. If you don't plan to let users build language learning apps, or auto-generate audio transcriptions you don't need Praat) 
-* HTK (to run the ProsodyLab's Aligner. If you don't use Prosody Aligner you don't need HTK)
-* ffmpeg (to run the ProsodyLab's Aligner or the Language Learning Android App maker. If you don't plan to let users build language learning apps, or auto-generate audio transcriptions you don't need FFMpeg) 
-* sox (to run the ProsodyLab's Aligner or the Language Learning Android App maker. If you don't plan to let users build language learning apps, or auto-generate audio transcriptions you don't need Sox) 
-* LaTeX
-* CouchDB
+### System
+
+* Mac or Linux
 * ports 3001, 6984, 8136, 8146 open
+
+### Software dependancies Mac
+
+You need to have following installed:
+* Node.js binary v0.6.19. Try this or see google for the most recent Node.js instructions for your machine.
+<code>
+http://nodejs.org/dist/v0.6.19/node-v0.6.19.pkg
+</code>
+* Git version control software to download the code and let you keep it updated.
+<code>
+http://git-scm.com/download/mac
+</code>
+* Audio service's dependencies. Try this or see the [ProsodyLab Aligner project's instructions](https://github.com/kylebgorman/Prosodylab-Aligner).
+<code>
+http://www.fon.hum.uva.nl/praat/download_mac.html
+http://www.ffmpegx.com/
+http://sourceforge.net/projects/sox/files/sox/
+Figure out how to install HTK from source http://htk.eng.cam.ac.uk/download.shtml
+It probably requires download and installing XCode from the Apple store. http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12
+</code>
+* CouchDB binary. Try this or see google for the most recent CouchDB instructions for your machine.
+<code>
+https://github.com/downloads/cloudnode/couchdbx-app/CouchDB%20Server-1.2.0-20120614.zip
+</code>
+
+### Software dependancies Linux
+
+You need to have following installed:
+* Node.js v0.6.19 or dependancies. Try this or see google for the most recent Node.js instructions for your machine.
+<code>
+$ sudo apt-get build-dep nodejs
+</code>
+* Git version control software to download the code and let you keep it updated.
+<code>
+$ sudo apt-get install git
+</code>
+* Audio service's dependencies. Try this or see the [ProsodyLab Aligner project's instructions](https://github.com/kylebgorman/Prosodylab-Aligner).
+<code>
+$ sudo apt-get install praat htk ffmpeg sox
+</code>
+* CouchDB v 1.2 or dependancies. Try this or see google for the most recent CouchDB instructions for your machine.
+<code>
+$ sudo apt-get build-dep couchdb
+$ sudo apt-get install libcurl4-gnutls-dev libtool
+</code>
 
 If your server doesn't have C++ compiler or Git installed, the install script will ask you to install it/them. 
 
