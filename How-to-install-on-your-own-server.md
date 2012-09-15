@@ -1,8 +1,10 @@
-If you're on this page, you probably want to rebrand the Chrome Extension and set up the FieldDB webservices to run on your own server. 
+If you're on this page, you probably want to rebrand the Chrome Extension and set up the FieldDB webservices to run on your own server. Or you want to develop some webservices for FieldDB so you need to set them up on your local machine. If you just want to develop or modify code in the FieldDB client (ie, modifying the user interface) you dont need to set all this up. [You can just clone the project and load it as an Unpacked Chrome extension.](https://github.com/OpenSourceFieldlinguistics/FieldDB/issues/572)
 
 If you just want to use the app to enter data, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
 
 ## Server Requirements  
+
+Below are text instructions for how to set up all the webservices. They are often out of date. We also made videos which might be easier to watch, and we have an entire set of issues which document these steps in [Milestone: Code Clean-up and Documentation for Future Devs](https://github.com/OpenSourceFieldlinguistics/FieldDB/issues?milestone=17&state=open). Once we have all the videos done in a rough draft form we will put a link to the playlist here. For now, try the scripts we have created...
 
 ### System
 
