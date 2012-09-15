@@ -22,13 +22,13 @@ http://nodejs.org/dist/v0.6.19/node-v0.6.19.pkg
 http://git-scm.com/download/mac
 </code>
 * Audio service's dependencies. Try this or see the [ProsodyLab Aligner project's instructions](https://github.com/kylebgorman/Prosodylab-Aligner).
-<code>
+<pre>
 http://www.fon.hum.uva.nl/praat/download_mac.html
 http://www.ffmpegx.com/
 http://sourceforge.net/projects/sox/files/sox/
 Figure out how to install HTK from source http://htk.eng.cam.ac.uk/download.shtml
 It probably requires download and installing XCode from the Apple store. http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12
-</code>
+</pre>
 * CouchDB binary. Try this or see google for the most recent CouchDB instructions for your machine.
 <code>
 https://github.com/downloads/cloudnode/couchdbx-app/CouchDB%20Server-1.2.0-20120614.zip
