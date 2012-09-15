@@ -2,7 +2,7 @@ If you're on this page, you probably want to rebrand the Chrome Extension and se
 
 If you just want to use the app to enter data, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
 
-## Server requirements (Linux or Mac) 
+## Server Requirements  
 
 ### System
 
@@ -13,14 +13,13 @@ If you just want to use the app to enter data, you can [use the version on the s
 
 You need to have following installed:
 * Node.js binary v0.6.19. Try this or see google for the most recent Node.js instructions for your machine.
-<code>
+<pre>
 http://nodejs.org/dist/v0.6.19/node-v0.6.19.pkg
-</code>
+</pre>
 * Git version control software to download the code and let you keep it updated.
-
-<code>
+<pre>
 http://git-scm.com/download/mac
-</code>
+</pre>
 * Audio service's dependencies. Try this or see the [ProsodyLab Aligner project's instructions](https://github.com/kylebgorman/Prosodylab-Aligner).
 <pre>
 http://www.fon.hum.uva.nl/praat/download_mac.html
@@ -30,9 +29,9 @@ Figure out how to install HTK from source http://htk.eng.cam.ac.uk/download.shtm
 It probably requires download and installing XCode from the Apple store. http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12
 </pre>
 * CouchDB binary. Try this or see google for the most recent CouchDB instructions for your machine.
-<code>
+<pre>
 https://github.com/downloads/cloudnode/couchdbx-app/CouchDB%20Server-1.2.0-20120614.zip
-</code>
+</pre>
 
 ### Software dependancies Linux
 
