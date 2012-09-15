@@ -1,5 +1,3 @@
-### Do you really need to use this page?
-
 ### This page is not for users
 
 If you just want to use the app to enter data, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
