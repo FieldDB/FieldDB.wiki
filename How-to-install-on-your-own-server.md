@@ -96,9 +96,9 @@ $ TBA
 Everything should be running, open your browser at [https://localhost:3001 ](https://localhost:3001 ) 
 
 
-## Windows How to install instructions
+## Windows instructions
 
-We don't reccomend developing or running a production server on Windows. If you have experience developing on Windows you can probably figure it out yourself by looking at the [Linux script](https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh) it has comments which tell you what it is doing. If you want to develop on Windows, and you have never developed software before, we recommend not trying to learn how to develop on Windows since most instructions for the software FieldDB uses, are for a variety of Linux or Mac. You can try using [Ubuntu Linux](http://www.ubuntu.com/download) it is quite user friendly.
+We don't reccomend developing or running a production server on Windows. It is theoretically possible. If you have experience developing on Windows you can probably figure it out yourself by looking at the [Linux script](https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/install_linux_download_and_set_up_ifield_servers_for_new_developers_quick_start.sh) it has comments which tell you what it is doing. If you want to develop on Windows, and you have never developed software before, we recommend not trying to learn how to develop on Windows since most instructions for the software FieldDB uses, are for a variety of Linux or Mac. You can try using [Ubuntu Linux](http://www.ubuntu.com/download) it is quite user friendly.
 
 ### A rough outline of the steps:
 
