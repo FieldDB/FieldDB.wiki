@@ -1,4 +1,4 @@
-If you're on this page, you probably want to rebrand and set up FieldDB to run on your own server. 
+If you're on this page, you probably want to rebrand the Chrome Extension and set up the FieldDB webservices to run on your own server. 
 
 If you just want to use the app to enter data, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
 
