@@ -1,6 +1,10 @@
+If you just want to use the app to enter data, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
+
+## Who should use this page
+
+
 If you're on this page, you probably want to rebrand the Chrome Extension and set up the FieldDB webservices to run on your own server. Or you want to develop some webservices for FieldDB so you need to set them up on your local machine. If you just want to develop or modify code in the FieldDB client (ie, modifying the user interface) you dont need to set all this up. [You can just clone the project and load it as an Unpacked Chrome extension.](https://github.com/OpenSourceFieldlinguistics/FieldDB/issues/572)
 
-If you just want to use the app to enter data, you can [use the version on the server that we set up for you](http://fieldlinguist.com).
 
 ## Server Requirements  
 
