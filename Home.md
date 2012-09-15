@@ -1,21 +1,19 @@
-Fieldlinguist's iField: An offline/online fieldlinguistics database which adapts to its user's I-Language.
+### Welcome to the FieldDB Community Wiki!
 
-### Welcome to the Fieldlinguist's iField Project Community Wiki!
+This wiki is a place where anyone can share links, recipes, guides with other FieldDB users. [[How to edit the wiki]]
 
-This wiki is a place where anyone can share links, recipes, guides with other Fieldlinguist's iField users. [[How to edit the wiki]]
+# What is FieldDB?
+FieldDB is a free, open source project developed collectively by field linguists and software developers to use the latest BigData and Cloud technology to make a modular, user-friendly app which can be used to collect, search and share your data.
 
-# What is Fieldlinguist's iField?
-Fieldlinguist's iField is a free, open source project developed collectively by field linguists and software developers to use the latest BigData and Cloud technology to make a modular, user-friendly app which can be used to collect, search and share your data.
-
-# Who can I use Fieldlinguist's iField with?
-* Fieldlinguist's iField is a Chrome app, which means it works on Windows, Mac, Linux, Android, iPad, and also offline.
+# Who can I use FieldDB with?
+* FieldDB is a Chrome app, which means it works on Windows, Mac, Linux, Android, iPad, and also offline.
 * Multiple collaborators can add to the same corpus, and you can encrypt any piece of data, keep it private within your corpus, or make it public to share with the community and other researchers.
 
-# How can Fieldlinguist's iField save me time?
-Fieldlinguist's iField uses machine learning and computational linguistics to adapt to your existing organization of the data which you import and predict how to gloss it. iField already supports import and export of many common formats, including ELAN, Praat, Toolbox, FLEx, Filemaker Pro, LaTeX, xml, csv and more, but if you have another format you'd like to import or export, Contact Us.
+# How can FieldDB save me time?
+FieldDB uses machine learning and computational linguistics to adapt to your existing organization of the data which you import and predict how to gloss it. FieldDB already supports import and export of many common formats, including ELAN, Praat, Toolbox, Filemaker Pro, LaTeX, xml, csv and more, but if you have another format you'd like to import or export, Contact Us.
 
-# What are the principles behind Fieldlinguist's iField?
-We designed iField from the ground up to be user-friendly, but also to conform to EMELD and DataOne best practices on formatting, archiving, open access, and security. For more information, see the data management sections of our white paper. We vow never to use your private data, you can find out more in our privacy policy.
+# What are the principles behind FieldDB?
+We designed FieldDB from the ground up to be user-friendly, but also to conform to EMELD and DataOne best practices on formatting, archiving, open access, and security. For more information, see the data management sections of our white paper. We vow never to use your private data, you can find out more in our [[Privacy Policy]].
 
 # Install
 
@@ -24,9 +22,47 @@ To find out more about the features and to install it, visit its website at [htt
 # For server admins
  * [[How to install on your own server]]
 
+# Team
+
+* [Alan Bale](http://linguistics.concordia.ca/bale/) (Concordia)
+* [M.E. Cathcart](http://udel.edu/~mdotedot/) (U Delaware)
+* [Gina Cook](http://gina.ilanguage.ca/) (iLanguage Lab Ltd)
+* [Jessica Coon](http://people.linguistics.mcgill.ca/~jessica/Welcome.html) (McGill)
+* [Theresa Deering](http://trisapeace.angelfire.com/) (iLanguage Lab Ltd)
+* [Yuliya Manyakina](http://egg.auf.net/people/manyakinayuliya/) (Stony Brook)
+* [Elise McClay](https://github.com/Kedersha) (McGill)
+* [Hisako Noguchi](http://linguistics.concordia.ca/gazette.html) (Concordia)
+* [Michael Wagner](http://prosodylab.org/) (McGill)
+
+# References 
+
+* [[Similar Software for Fieldlinguistics]]
+* [[Similar Software for sharing data]]
+* [[Software which can be used for the Auto Glosser Module]]
+ 
+# Software Documentation
+
+* [[Software Design Document]]
+* [Module Docs(JavaDoc)](http://builder.ilanguage.ca/job/FieldDB/javadoc/?)
+* [Module Tests](https://github.com/OpenSourceFieldlinguistics/FieldDB/tree/master/tests)
+* [[Software Requirements Specification]]
+
+# Funding
+
+We have some small funding TBA
+
+# License 
+
+This project is released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license, which is an very non-restrictive open source license which basically says you can adapt the code to any use you see fit.
+
+# Privacy Policy
+
+[[Privacy Policy]]
+
+
 # Functional Requirements
 
-Functional requirements put simply are buttons and features that do something for the user. 
+Functional requirements put simply, are buttons and features that do something for the user. 
 
 * The system shall **allow for data entry** like all other fieldlinguistics databases.
 * The system shall allow **drag and drop audio** to attach audio to your data.
@@ -54,38 +90,3 @@ Non-functional requirements put simply, are overarching considerations which aff
 * The system shall be **collaborative** The system shall have users and teams, and permissions for corpora which will ensure that data can be safely shared and edited by multiple users. The corpus will be versioned so that users can track changes and revert mistakes.
 * The system shall run on **touch devices** Touch tablets are one of the easiest tools to carry to the field, they have a long battery life, they can play videos or show images for the language consultant to elicit complicated contexts (such as quantification and scope), they permit recording audio and video and direct publishing to YouTube or other service. Android tablets are particularly easy to program and integrate the microphone directly into the database. 
 * The system shall be **smart** The system shall try to guess what users do most often, and automate the process for them. Most importantly, predictable glossing information should be automated as much as possible.
-
-# Team
-
-* Alan Bale (McGill, Concordia)
-* M.E. Cathcart (U Delaware)
-* Gina Cook (iLanguage Lab LTD)
-* Jessica Coon (McGill)
-* Theresa Deering (iLanguage Lab LTD)
-* Yuliya Manyakina (Concordia, Stony Brook)
-* Hisako Noguchi (Concordia)
-
-# References 
-
-* [[Similar Software for Fieldlinguistics]]
-* [[Similar Software for sharing data]]
-* [[Software which can be used for the Auto Glosser Module]]
- 
-# Software Documentation
-
-* [[Software Design Document]]
-* [Module Documentation](http://redmine.ilanguage.ca:8080/job/Drag-and-Drop-FieldLinguistics/javadoc/?)
-* [Module Tests](https://github.com/iLanguage/iField/tree/master/tests)
-* [[Software Requirements Specification]]
-
-# Funding
-
-We have some small funding TBA
-
-# License 
-
-This project is released under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license, which is an very non-restrictive open source license which basically says you can adapt the software to any use you see fit.
-
-# Privacy Policy
-
-[[Privacy Policy]]
