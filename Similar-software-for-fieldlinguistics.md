@@ -31,6 +31,12 @@ http://downloads.sil.org/FieldWorks/Movies/Demo%20Movies.html
 * TextSTAT http://neon.niederlandistik.fu-berlin.de/en/textstat/
 * * This isn't really a database software -- it's more for concordances, word-frequency, and other stats/analysis on a text file. It's simple and very lightweight and good at the few things it does. 
 
+
+There are more projects/software reviewed here
+* http://www.nflrc.hawaii.edu/ldc/current/
+
+
+
 # Existing Web-based software that corpus linguists made/use:
 * Field database (made in cold fusion) http://emeld.org/school/workroom/lexicon/index.html
 * * Benefits: constrains user input, choose language from the ethnologue, choose categories from a list of predefined categories (why dont they have a distinction between light verb and verb?)
