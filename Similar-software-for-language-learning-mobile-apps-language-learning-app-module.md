@@ -10,6 +10,8 @@
 * * requires additional hardware (headset with mic)
 * * not customizable to the student--each student is presented with the same material in the same way, regardless of proficiency. 
 
+
+
 * [Busuu app](http://www.busuu.com/mobile)
 * Benefits:
 * * cute interface, easy for students to grasp
