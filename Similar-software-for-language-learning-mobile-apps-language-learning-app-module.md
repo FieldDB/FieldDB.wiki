@@ -28,3 +28,14 @@
 * Pitfalls:
 * * offline version is quite limited--"my corrections" and other features become unavailable
 * * too reading/writing-focused--though the student hears the language, they never need to speak it
+
+<p></p>
+To be reviewed:
+<p></p>
+*[memrise](http://www.memrise.com/)
+
+<p></p>
+*[pimsleur](http://www.pimsleur.com/)
+
+<p></p>
+*[listen and speak](https://play.google.com/store/apps/details?id=com.ninespikes.android.lsteacher)
