@@ -26,6 +26,5 @@
 * * * multiple choice vocabulary questions
 * * * etc.
 * Pitfalls:
-* * 
 * * offline version is quite limited--"my corrections" and other features become unavailable
 * * too reading/writing-focused--though the student hears the language, they never need to speak it
