@@ -60,5 +60,4 @@
 * * analyses recording of student's voice and grades it
 * Pitfalls:
 * * requires that the resources (audio and textual) exist for a vast variety of topics--Mi'gmaq simply doesn't have that, and it would require building from the bottom up
-* * naturalistic approach can seem intimidating on first 
-* * 
+* * naturalistic approach can seem intimidating at first
