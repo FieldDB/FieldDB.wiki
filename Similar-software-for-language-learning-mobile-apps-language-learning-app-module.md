@@ -32,26 +32,33 @@
 <p></p>
 
 * [memrise](http://www.memrise.com/)
-* Benefits
-* * nice metaphor (learning a new concept = planting a seed; reviewing it = watering it)
+* Benefits:
+* * nice metaphor and game (learning a new concept = planting a seed; reviewing it = watering it)
 * * sends reminders to user to "take care of their garden" (aka review material)
 * * multiple exercise types
-* Pitfalls
+* Pitfalls:
 * * no speaking component
 * * offline functionality is very limited
 
 <p></p>
 
 * [pimsleur](http://www.pimsleur.com/)
-* Benefits
+* Benefits: 
 * * requires that student speak (and listen) early on
 * * repetition is encoded into the program
 * * right-to-left repetition of word by syllable--great for showcasing endings, especially in an ending-heavy language like Mi'gmaq.
-* Pitfalls
+* Pitfalls: 
 * * doesn't focus on teaching writing systems--it's possible, but not easily-accessible
 * * no gamification
 
 <p></p>
-To be reviewed:
-<p></p>
 * [listen and speak](https://play.google.com/store/apps/details?id=com.ninespikes.android.lsteacher)
+* Benefits: 
+* * requires that student speak (and listen) early on
+* * extremely naturalistic mode of learning (repetition of phrases you might not actually understand)
+* * student picks topics they want to learn about
+* * analyses recording of student's voice and grades it
+* Pitfalls:
+* * requires that the resources (audio and textual) exist for a vast variety of topics--Mi'gmaq simply doesn't have that, and it would require building from the bottom up
+* * naturalistic approach can seem intimidating on first 
+* * 
