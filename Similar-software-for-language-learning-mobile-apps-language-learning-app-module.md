@@ -31,20 +31,27 @@
 
 <p></p>
 
-*[memrise](http://www.memrise.com/)
+* [memrise](http://www.memrise.com/)
 * Benefits
 * * nice metaphor (learning a new concept = planting a seed; reviewing it = watering it)
 * * sends reminders to user to "take care of their garden" (aka review material)
 * * multiple exercise types
 * Pitfalls
 * * no speaking component
-* * no offline existence
+* * offline functionality is very limited
 
 <p></p>
 
+* [pimsleur](http://www.pimsleur.com/)
+* Benefits
+* * requires that student speak (and listen) early on
+* * repetition is encoded into the program
+* * right-to-left repetition of word by syllable--great for showcasing endings, especially in an ending-heavy language like Mi'gmaq.
+* Pitfalls
+* * doesn't focus on teaching writing systems--it's possible, but not easily-accessible
+* * no gamification
+
+<p></p>
 To be reviewed:
 <p></p>
-*[pimsleur](http://www.pimsleur.com/)
-
-<p></p>
-*[listen and speak](https://play.google.com/store/apps/details?id=com.ninespikes.android.lsteacher)
+* [listen and speak](https://play.google.com/store/apps/details?id=com.ninespikes.android.lsteacher)
