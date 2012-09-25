@@ -30,10 +30,19 @@
 * * too reading/writing-focused--though the student hears the language, they never need to speak it
 
 <p></p>
-To be reviewed:
-<p></p>
-*[memrise](http://www.memrise.com/)
 
+*[memrise](http://www.memrise.com/)
+* Benefits
+* * nice metaphor (learning a new concept = planting a seed; reviewing it = watering it)
+* * sends reminders to user to "take care of their garden" (aka review material)
+* * multiple exercise types
+* Pitfalls
+* * no speaking component
+* * no offline existence
+
+<p></p>
+
+To be reviewed:
 <p></p>
 *[pimsleur](http://www.pimsleur.com/)
 
