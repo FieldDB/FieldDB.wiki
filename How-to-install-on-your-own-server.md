@@ -36,7 +36,7 @@ http://git-scm.com/download/mac
 * Audio service's dependencies. Try this or see the [ProsodyLab Aligner project's instructions](https://github.com/kylebgorman/Prosodylab-Aligner).
 <pre>
 http://www.fon.hum.uva.nl/praat/download_mac.html
-http://www.ffmpegx.com/
+http://ffmpegmac.net/
 http://sourceforge.net/projects/sox/files/sox/
 Figure out how to install HTK from source http://htk.eng.cam.ac.uk/download.shtml
 It probably requires download and installing XCode from the Apple store. http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12
