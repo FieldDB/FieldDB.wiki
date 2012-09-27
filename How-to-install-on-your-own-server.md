@@ -1,4 +1,4 @@
-## How to build FieldDB  
+## How to build FieldDB  - Quick start
 
 There are two scripts in our [repository,] (https://github.com/OpenSourceFieldlinguistics/FieldDB) one for Linux, one for Mac which will set up a "fielddbworkspace" for you where all your services can run as unprivileged users and where your logs will go. Choose the relevant script for your machine, and try to run it. It will tell you if your computer needs some dependancies (explained in the sections below).
 
@@ -16,7 +16,7 @@ $ bash install_linux_download_and_set_up_fielddb_servers_for_new_developers_quic
 The install script creates a directory (folder) named "fielddbworkspace" and in there downloads and installs Mongo database, Node the authentication service, the web server and the core client code. The script also tests your set up by turning on the auth service. If the scripts dont work on your machine, more details of the substeps for each substep are in the comments of the provided scripts, leave us a note in our issue tracker if you have questions. 
 
 
-## More info
+## More info - The details...
 
 ### This page is not for users
 
