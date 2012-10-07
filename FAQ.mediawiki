@@ -1,0 +1,41 @@
+==What does LingSync do?==
+LingSync is a free Chrome app that lets you and your team edit linguistic data collaboratively, online and offline, from any computer, Android, or iOS (iPhone/iPad) device. It includes an autoglosser that learns to predict morphemes and morpheme breaks, support for audio and video right next to your text, import and export from popular programs, advanced search, item-level privacy settings, and lots of customization options. For an overview of all features, check out [https://docs.google.com/presentation/pub?id=1KQaq4jbGM9roakDNPuj_jxWPL5v0NXJNBWaLJpqDzHc&start=false&loop=false&delayms=10000#slide=id.p Why LingSync]
+
+==Does LingSync work with the program(s) I already use?==
+* Currently supported import formats: plain text, csv, Praat, ELAN, FLEx, Toolbox, Filemaker Pro
+* Currently supported export formats: text, csv, Praat, ELAN, XML, json, LaTeX (pre-formatted glosses for handouts)
+We’re always looking to add more formats, and many data sets have their quirks that we’re happy to support. Contact us!
+
+==What happens to my data?==
+LingSync allows only you to view your data by default, and if you choose to share a corpus with other people, you can also encrypt individual items from your contributors. You can choose to only store your data locally on your computer (although then you won't be able to sync it across multiple devices), or store it on our protected servers or [[How to install on your own server|your own server]] (or your university's).
+
+We designed FieldDB from the ground up to conform to EMELD and DataOne best practices on formatting, archiving, open access, and security. For more information, see the data management sections of our white paper. We vow never to use your private data: you can find out more in our [[Privacy Policy]].
+
+LingSync supports many formats of data import and export. We never want to "lock" your data into the app. At any time, you can download all your text, audio, and video into a single .zip file, or you can export it in a variety of other formats (see previous question).
+
+==Who's behind this?==
+LingSync is a project of field linguists and programmer-linguists who wanted to make managing field linguistics data easy and fun using cutting-edge machine learning and computational linguistics. 
+
+Programmer-linguists
+* [http://gina.ilanguage.ca/ Gina Cook] (iLanguage Lab Ltd)
+* [http://trisapeace.angelfire.com/ Theresa Deering] (iLanguage Lab Ltd)
+* [http://egg.auf.net/people/manyakinayuliya/ Yuliya Manyakina] (Stony Brook)
+* [https://github.com/Kedersha Elise McClay] (McGill)
+* [http://linguistics.concordia.ca/gazette.html Hisako Noguchi] (Concordia)
+
+Field linguists
+* [http://linguistics.concordia.ca/bale/ Alan Bale] (Concordia)
+* [http://people.linguistics.mcgill.ca/~jessica/Welcome.html Jessica Coon] (McGill)
+* [http://sites.google.com/site/gretchenmcculloch/ Gretchen McCulloch] (McGill)
+* [http://www.mcgill.ca/linguistics/people/faculty/wagner Michael Wagner] (McGill)
+
+==How can I help?==
+We're so glad you asked! There are lots of ways you can help: spread the word, fund a feature, or collaborate with us. In fact, we made a whole page with suggestions: [[How to Help]].
+
+==Can I use LingSync with my field methods class?==
+The collaborative aspect of LingSync makes it a great fit for field methods classes. We're planning on piloting the app with a field methods class beginning in January 2013. Let us know if you would be interested in this! 
+
+==What are iField and iCampo?==
+LingSync used to be named iField, but we changed the name as of Sept 28, 2012. Our app, website, Twitter, Facebook, etc all now reflect the new name. 
+
+iCampo is the name for the Spanish-language version of the app, which was launched in August 2012 in Patzun, Guatemala at CAML/FAMLi. 
