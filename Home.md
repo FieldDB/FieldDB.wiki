@@ -19,7 +19,7 @@ We designed FieldDB from the ground up to be user-friendly, but also to conform 
 FieldDB/LingSync is a free, open source project that only improves when people are working on it! We need your help growing the community of people working on LingSync and enabling them to devote more time to it. Find out how to do this in [[How to Help]].
 
 # FAQ 
-For more information, see our list of [[FAQ|frequently asked questions]]. Let us know if you think of a question that should be added to the FAQ. 
+For more information, see our list of [[frequently asked questions|FAQ]]. Let us know if you think of a question that should be added to the FAQ. 
 
 # Install
 
