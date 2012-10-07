@@ -13,7 +13,13 @@ FieldDB is a free, open source project developed collectively by field linguists
 FieldDB uses machine learning and computational linguistics to adapt to your existing organization of the data which you import and predict how to gloss it. FieldDB already supports import and export of many common formats, including ELAN, Praat, Toolbox, Filemaker Pro, LaTeX, xml, csv and more, but if you have another format you'd like to import or export, Contact Us.
 
 # What are the principles behind FieldDB?
-We designed FieldDB from the ground up to be user-friendly, but also to conform to EMELD and DataOne best practices on formatting, archiving, open access, and security. For more information, see the data management sections of our white paper. We vow never to use your private data, you can find out more in our [[Privacy Policy]].
+We designed FieldDB from the ground up to be user-friendly, but also to conform to EMELD and DataOne best practices on formatting, archiving, open access, and security. For more information, see the data management sections of our white paper. We vow never to use your private data: you can find out more in our [[Privacy Policy]].
+
+# How to Help
+FieldDB/LingSync is a free, open source project that only improves when people are working on it! We need your help growing the community of people working on LingSync and enabling them to devote more time to it. Find out how to do this in [[How to Help]].
+
+# FAQ 
+For more information, see our list of [[FAQ|frequently asked questions]]. Let us know if you think of a question that should be added to the FAQ. 
 
 # Install
 
