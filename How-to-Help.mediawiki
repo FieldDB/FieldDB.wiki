@@ -1,0 +1,49 @@
+LingSync becomes more awesome in direct proportion to the amount of time spent developing it. We need your help growing the community of people working with and on LingSync and enabling them to devote more time to it. Here are some things you can do.
+
+==Talk==
+
+* Like us at [http://www.facebook.com/LingSyncApp facebook.com/LingSyncApp] or follow [http://www.twitter.com/lingsync @LingSync] on Twitter
+* Tell your linguist friends about LingSync, particularly field linguists interested in technology and computational linguists
+* Share our [http://www.lingsync.org website], overview video (to be created), [http://www.facebook.com/lingsyncapp Facebook page] or [http://www.twitter.com/lingsync Twitter] 
+* Do a presentation at your university or research group about LingSync. We have slides already that you can use as-is or modify: [https://docs.google.com/presentation/pub?id=1KQaq4jbGM9roakDNPuj_jxWPL5v0NXJNBWaLJpqDzHc&start=false&loop=false&delayms=10000#slide=id.p Why LingSync]
+* Add a “we use LingSync” button to your personal or project webpage or blog
+
+==Fund==
+
+* Fund us to add a new feature to LingSync 
+** There are many features or modules that we’d like to implement but we haven’t yet had the time or funds
+** Pick one of these that is relevant to your work, and fund us to make it happen
+** Some examples: 
+*** Language-learning app that integrates with corpus
+*** Search for phonological features in context
+*** Prosody aligner
+*** Ability to export corpus as wiki-style dictionary
+*** Improved auto-glosser
+*** Ability to find relevant data from the internet to add to your corpus
+** Or, talk to us about your needs and we can come up with other ideas for modules
+
+*Fund a student as a research assistant to work on improving a part of LingSync that would be useful to you (see list above)
+** We can try to pair you with an interested student in Montreal, or a student who you already know can work remotely at your own university
+** ''Students: contact us or try to persuade your profs to get you involved with LingSync!''
+** We will videochat with them weekly and train them to use Javascript, HTML5, Github, and other tools
+** Student gains valuable technical skills, the project gains new features
+** No programming experience necessary -- if you can make a syntax tree, we can teach you how to code
+
+* Fund us to provide technical support to a field methods class or team project using LingSync
+** Training videos and documentation for your users
+** We help you set up your team corpus and server
+** Tech support via email and videochat 
+
+We can provide documentation on the goals, history, etc. for you to use with your funding agency or community organization. <White Paper>
+
+==Collaborate==
+
+* Notice a bug or something confusing about the interface? Let us know
+* Think of something that you wish LingSync did? Tell us
+
+* Do you have field linguistics data in any structured format that we could use as training data for our auto-glosser or make publicly accessible on the web as a demo corpus? Send it to us! 
+
+* Are you a linguist who already has some programming experience? We want to hear from you! 
+* Are you a linguist with other skills like graphic design or video production/editing? We also want to hear from you!  
+
+* Do you already have a script, program, or app that you use for some type of linguistic work or analysis, but it doesn’t have a nice interface or you want to make it available for more users? We’d love to integrate it into LingSync. Talk to us!
