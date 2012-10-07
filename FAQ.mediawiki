@@ -16,14 +16,14 @@ LingSync supports many formats of data import and export. We never want to "lock
 ==Who's behind this?==
 LingSync is a project of field linguists and programmer-linguists who wanted to make managing field linguistics data easy and fun using cutting-edge machine learning and computational linguistics. 
 
-Programmer-linguists
+====Programmer-linguists====
 * [http://gina.ilanguage.ca/ Gina Cook] (iLanguage Lab Ltd)
 * [http://trisapeace.angelfire.com/ Theresa Deering] (iLanguage Lab Ltd)
 * [http://egg.auf.net/people/manyakinayuliya/ Yuliya Manyakina] (Stony Brook)
 * [https://github.com/Kedersha Elise McClay] (McGill)
 * [http://linguistics.concordia.ca/gazette.html Hisako Noguchi] (Concordia)
 
-Field linguists
+====Field linguists====
 * [http://linguistics.concordia.ca/bale/ Alan Bale] (Concordia)
 * [http://people.linguistics.mcgill.ca/~jessica/Welcome.html Jessica Coon] (McGill)
 * [http://sites.google.com/site/gretchenmcculloch/ Gretchen McCulloch] (McGill)
