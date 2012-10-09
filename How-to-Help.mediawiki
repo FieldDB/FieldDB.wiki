@@ -3,7 +3,7 @@ LingSync becomes more awesome in direct proportion to the amount of time spent d
 ==Talk==
 
 * Like us at [http://www.facebook.com/LingSyncApp facebook.com/LingSyncApp] or follow [http://www.twitter.com/lingsync @LingSync] on Twitter
-* Tell your linguist friends about LingSync, particularly field linguists interested in technology and programming
+* Tell your linguist friends about LingSync, particularly field linguists with experience/interest in programming languages
 * Share our [http://www.lingsync.org website], overview video (to be created), [http://www.facebook.com/lingsyncapp Facebook page] or [http://www.twitter.com/lingsync Twitter] 
 * Do a presentation at your university or research group about LingSync. We have slides already that you can use as-is or modify: [https://docs.google.com/presentation/pub?id=1KQaq4jbGM9roakDNPuj_jxWPL5v0NXJNBWaLJpqDzHc&start=false&loop=false&delayms=10000#slide=id.p Why LingSync]
 * Add a “we use LingSync” button to your personal or project webpage or blog
