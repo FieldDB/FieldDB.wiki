@@ -1,4 +1,4 @@
-LingSync becomes more awesome in direct proportion to the amount of time spent developing it. We need your help growing the community of people working with and on LingSync and enabling them to devote more time to it. Here are some things you can do.
+LingSync is OpenSource, it becomes more awesome in direct proportion to the amount of time spent developing it. We need your help growing the community of people working with and on LingSync and enabling them to devote more time to it. Here are some things you can do.
 
 ==Talk==
 
