@@ -17,7 +17,7 @@ LingSync becomes more awesome in direct proportion to the amount of time spent d
 ** Student gains valuable technical skills, the project gains new features or makes existing features more robust
 ** No programming experience necessary! -- If you can make a syntax tree, we can teach you how to code
 
-* Fund us to add a new feature to LingSync 
+* Hire a programmer to add a new feature to LingSync 
 ** There are some features or modules that we’d like to implement, but we are waiting to have the time or funds
 ** The features/modules mostly involve using existing OpenSource software to make it easier to analyize and/or share your data with the language community you are working with, or with your collaborators
 ** If one of these is relevant to your work, you can help us fund it to make it happen
@@ -31,12 +31,12 @@ LingSync becomes more awesome in direct proportion to the amount of time spent d
 *** Ability to find relevant data from the internet, and add it to your corpus 
 ** Or, talk to us about your needs and we can come up with other ideas for modules
 
-* Fund us to provide technical support to a field methods class or team project using LingSync
+* Fund a previous intern to provide you with technical support to a field methods class or team project using LingSync
 ** Training videos and documentation for your users
-** We help you set up your team corpus and server
+** They can help you set up your team corpus and server
 ** Tech support via email and videochat 
 
-We can provide documentation on the goals, history, etc. for you to use with your funding agency or community organization. https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/docs/WhitePaper.pdf
+If you need documentation on the goals, methodology etc of your data management processes, we can provide documentation for you which you can copy paste into your documentation for your funding agency or community organization: https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/docs/WhitePaper.pdf
 
 ==Collaborate==
 
