@@ -40,7 +40,7 @@ If you need documentation on the goals, methodology etc of your data management 
 
 ==Collaborate==
 
-LingSync is a very modular app, its easy to contribute to make it better. One of the best ways for it to save you time preparing your data for analysis, is by customizing it to your data or your existing workflow. Because it's OpenSource we have designed it to play nicely with all our favorite tools (Praat, Elan, Flex, R, etc)
+LingSync is a very modular app, we have done our best to make contributing skills and/or know how actually save you time, rather than taking time away from your research. One of the best ways for it to save you time preparing your data for analysis, is by customizing it to your data or your existing workflow. Because it's OpenSource, and it was designed by researchers in Prosody, Morphology and Semantics we have designed it to play nicely with all our favorite tools (Praat, Elan, Flex, R, as well as some computational linguistics tools which are less known).
 
 * Notice a bug or something confusing about the interface? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Let us know]
 * Think of something that you wish LingSync did? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Tell us]
