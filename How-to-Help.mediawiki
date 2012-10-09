@@ -45,7 +45,7 @@ LingSync is a very modular app, we have done our best to make contributing skill
 * Notice a bug or something confusing about the interface? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Let us know]
 * Think of something that you wish LingSync did? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Tell us]
 
-* Do you have field linguistics data in any structured format that we could use as training data for our auto-glosser or make publicly accessible on the web as a demo corpus? [opensource@lingsync.org Send it to us] 
+* Do you have field linguistics data in any structured format that we could use as training data for our auto-glosser or make publicly accessible on the web as a demo corpus? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Send it to us] 
 
 * Are you a linguist who already has some programming experience? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ We want to hear from you]
 * Are you a linguist with other skills like graphic design or video production/editing? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ We also want to hear from you]
