@@ -14,7 +14,7 @@ We designed LingSync from the ground up to conform to EMELD and DataOne best pra
 LingSync supports many formats of data import and export. We never want to "lock" your data into the app. At any time, you can download all your text, audio, and video into a single .zip file, or you can export it in a variety of other formats (see previous question).
 
 ==Who's behind this?==
-LingSync is a project of field linguists and programmer-linguists who wanted to make managing field linguistics data easy and fun using cutting-edge machine learning and computational linguistics. You can see an updated list of us on the [http://lingsync.org/ project's webage].
+LingSync is the brain child of some Montreal field linguists, and their friends from grad school. They started designing the app's desiderata over email in Spring 2012. They happened to know someone, who knew about a team of programmers who were also field linguists. In May 2012 everyone got together to make a wish list of what a database app would be like. The programmers took their ideas, and looked for technology that would make it possible to enter data on and offline. The programmers and interns are listed on the [http://lingsync.org/ project's webage]. You can even [https://wwwdev.fieldlinguist.com:3181/dev.html see videos of the development team on their blog.]
 
 ==How can I help?==
 We're so glad you asked! There are lots of ways you can help: spread the word, fund a feature, or collaborate with us. In fact, we made a whole page with suggestions: [[How to Help]].
