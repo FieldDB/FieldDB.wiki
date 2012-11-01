@@ -23,7 +23,7 @@ For more information, see our list of [[frequently asked questions|FAQ]]. Let us
 
 # Install
 
-To find out more about the features and to install it, visit its website at [http://fieldlinguist.com](http://fieldlinguist.com)
+To find out more about the features and to install it, visit its website at [http://lingsync.org](http://lingsync.org)
 
 # For server admins
  * [[How to install on your own server]]
