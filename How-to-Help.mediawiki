@@ -1,4 +1,4 @@
-LingSync is OpenSource, it becomes more awesome in direct proportion to the amount of time spent developing it. We need your help growing the community of people working with and on LingSync and enabling them to devote more time to it. Here are some things you can do.
+LingSync is OpenSource, so it becomes more awesome in direct proportion to the amount of time spent developing it. We need your help growing the community of people working with and on LingSync and enabling them to devote more time to it. Here are some things you can do.
 
 ==Talk==
 
@@ -6,7 +6,21 @@ LingSync is OpenSource, it becomes more awesome in direct proportion to the amou
 * Tell your linguist friends about LingSync, particularly field linguists with experience/interest in programming languages
 * Share our [http://www.lingsync.org website], overview video (to be created), [http://www.facebook.com/lingsyncapp Facebook page] or [http://www.twitter.com/lingsync Twitter] 
 * Do a presentation at your university or research group about LingSync. We have slides already that you can use as-is or modify: [https://docs.google.com/presentation/pub?id=1KQaq4jbGM9roakDNPuj_jxWPL5v0NXJNBWaLJpqDzHc&start=false&loop=false&delayms=10000#slide=id.p Why LingSync]
-* Add a “we use LingSync” button to your personal or project webpage or blog
+* Add a “we use LingSync” link to your personal or project webpage or blog
+
+==Collaborate==
+
+LingSync is a very modular app: we have done our best to make contributing skills and/or know how actually save you time, rather than taking time away from your research. One of the best ways for it to save you time preparing your data for analysis, is by customizing it to your data or your existing workflow. Because it's OpenSource, and it was designed by researchers in Prosody, Morphology and Semantics we have designed it to play nicely with all our favorite tools (Praat, Elan, FLEx, R, as well as some computational linguistics tools which are less known).
+
+* Notice a bug or something confusing about the interface? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Let us know]
+* Think of something that you wish LingSync did? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Tell us]
+
+* Do you have field linguistics data in any structured format that we could use as training data for our auto-glosser or make publicly accessible on the web as a demo corpus? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Send it to us] 
+
+* Are you a linguist who already has some programming experience? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ We want to hear from you]
+* Are you a linguist with other skills like graphic design or video production/editing? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ We also want to hear from you]
+
+* Do you already have a script, program, or app that you use for some type of linguistic work or analysis, but it doesn’t have a graphical interface or you want to make it available for more users? We’d love to integrate it into LingSync. [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ  Talk to us]
 
 ==Fund==
 
@@ -36,18 +50,4 @@ LingSync is OpenSource, it becomes more awesome in direct proportion to the amou
 ** They can help you set up your team corpus and server
 ** Tech support via email and videochat 
 
-If you need documentation on the goals, methodology etc of your data management processes, we can provide documentation for you which you can copy paste into your documentation for your funding agency or community organization: https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/docs/WhitePaper.pdf
-
-==Collaborate==
-
-LingSync is a very modular app, we have done our best to make contributing skills and/or know how actually save you time, rather than taking time away from your research. One of the best ways for it to save you time preparing your data for analysis, is by customizing it to your data or your existing workflow. Because it's OpenSource, and it was designed by researchers in Prosody, Morphology and Semantics we have designed it to play nicely with all our favorite tools (Praat, Elan, Flex, R, as well as some computational linguistics tools which are less known).
-
-* Notice a bug or something confusing about the interface? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Let us know]
-* Think of something that you wish LingSync did? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Tell us]
-
-* Do you have field linguistics data in any structured format that we could use as training data for our auto-glosser or make publicly accessible on the web as a demo corpus? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ Send it to us] 
-
-* Are you a linguist who already has some programming experience? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ We want to hear from you]
-* Are you a linguist with other skills like graphic design or video production/editing? [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ We also want to hear from you]
-
-* Do you already have a script, program, or app that you use for some type of linguistic work or analysis, but it doesn’t have a graphical interface or you want to make it available for more users? We’d love to integrate it into LingSync. [https://docs.google.com/spreadsheet/viewform?formkey=dGFyREp4WmhBRURYNzFkcWZMTnpkV2c6MQ  Talk to us]
+If you need documentation on the goals, methodology etc of your data management processes, we can provide documentation for you which you can copy-paste into your documentation for your funding agency or community organization: https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/docs/WhitePaper.pdf
