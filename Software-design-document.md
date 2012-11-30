@@ -10,6 +10,6 @@ The software design is documented on the fly and across time in our [Issue Track
 
 * [Features and Bugs](https://github.com/OpenSourceFieldlinguistics/FieldDB/issues)
 
-* [Module Docs](http://builder.ilanguage.ca/job/FieldDB/javadoc/?)
+* [Module Docs](http://builder.ilanguage.ca/job/FieldDB/ws/javadoc/index.html)
 
 * [Specifications written as Jasmine Tests](https://github.com/OpenSourceFieldlinguistics/FieldDB/tree/master/tests)
