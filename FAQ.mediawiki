@@ -4,6 +4,7 @@ LingSync is a free Chrome app that lets you and your team edit linguistic data c
 ==Does LingSync work with the program(s) I already use?==
 * Currently supported import formats: plain text, csv, Praat, ELAN, FLEx, Toolbox, Filemaker Pro
 * Currently supported export formats: text, csv, Praat, ELAN, XML, json, LaTeX (pre-formatted glosses for handouts)
+* Audio formats: wav, mp3, ogg
 We’re always looking to add more formats, and many data sets have their quirks that we’re happy to support. Contact us!
 
 ==What happens to my data?==
