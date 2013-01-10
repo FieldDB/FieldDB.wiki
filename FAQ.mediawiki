@@ -14,6 +14,9 @@ We designed LingSync from the ground up to conform to EMELD and DataOne best pra
 
 LingSync supports many formats of data import and export. We never want to "lock" your data into the app. At any time, you can download all your text, audio, and video into a single .zip file, or you can export it in a variety of other formats (see previous question).
 
+==Common Problems and Fixes==
+* ''Even though I have a fair bit of data in my corpus, the autoglosser isn't popping up.'' At some point, you may have selected the checkbox "Prevent this page from creating additional dialog boxes" in a popup. This prevents any more autoglosser popups. The easiest way to fix this is to uninstall the LingSync app and then reinstall it (sync your data before uninstalling and it will be preserved when you reinstall it). 
+
 ==Who's behind this?==
 LingSync is the brain child of some Montreal field linguists, and their friends from grad school. They started designing the app's desiderata over email in Spring 2012. They happened to know someone, who knew about a team of programmers who were also field linguists and who could handle the software engineering challenges of making a modular encrypted app which integrated with existing tools that linguists use. In May 2012 everyone got together to make a wish list of what a database app would be like. The programmers took their ideas, and looked for technology that would make it possible to enter data on and offline. The programmers and interns are listed on the [http://lingsync.org/ project's webage]. You can even [https://wwwdev.fieldlinguist.com:3181/dev.html see videos of the development team on their blog.]
 
