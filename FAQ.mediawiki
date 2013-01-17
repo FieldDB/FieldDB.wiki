@@ -7,6 +7,12 @@ LingSync is a free Chrome app that lets you and your team edit linguistic data c
 * Audio formats: wav, mp3, ogg
 We’re always looking to add more formats, and many data sets have their quirks that we’re happy to support. Contact us!
 
+Here are some sample ways you could use LingSync to import and organize your data: 
+* [Workflow 1 - day to day sessions](https://docs.google.com/drawings/d/1aOorbHzjG2Zugc5Dmkwc5dK1N_2fU67P0hxUlCL4axs/edit) 
+* [Workflow 2 - import/train glosser](https://docs.google.com/drawings/d/1YFkH7d3jsAUqnmjf0nxImijCgOTJANOVqzgjFmxqsDo/edit)
+* [Workflow 3 - transcribe audio/video](https://docs.google.com/drawings/d/1gJc7Sc9y0j3gS6XHKIHp0x0knxmTwiiFga5RT5ILoG4/edit)
+
+
 ==What happens to my data?==
 LingSync allows only you to view your data by default, and if you choose to share a corpus with other people, you can also encrypt individual items from your contributors. You can choose to only store your data locally on your computer (although then you won't be able to sync it across multiple devices), or store it on our protected servers or [[How to install on your own server|your own server]] (or your university's).
 
