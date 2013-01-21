@@ -4,7 +4,7 @@ We are using Scrum development practices which focus on delivering something to 
 
 The software design is documented on the fly and across time in our [Issue Tracker](https://github.com/OpenSourceFieldlinguistics/FieldDB/issues). Each issue represents a user story or a feature, or a bug. The Issue tracker and our milestones are the best place to get an idea of what the software is designed to do, what it does now, and what it will do.
 
-* [Screencasts, Boardcasts in the Developers blog](https://www.lingsync.org/dev.html)
+* [Screencasts, Boardcasts in the Developers blog](https://www.lingsync.org/dev.html) To learn about technical roadblocks and what was in each release.
 
 * [Deliverables and Milestones](https://github.com/OpenSourceFieldlinguistics/FieldDB/issues/milestones)
 
