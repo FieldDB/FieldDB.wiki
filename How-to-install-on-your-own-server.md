@@ -36,5 +36,14 @@ The install script creates a directory (folder) named "fielddbworkspace" and in 
 
 Below are text instructions for how to set up all the webservices. They are often out of date. We also made videos which might be easier to watch, and we have an entire set of issues which document these steps in [Milestone: Code Clean-up and Documentation for Future Devs](https://github.com/OpenSourceFieldlinguistics/FieldDB/issues?milestone=17&state=open). Once we have all the videos done in a rough draft form we will put a link to the playlist here. For now, try the scripts we have created...
 
+## Recommended Ports and service naming conventions
+
+* websiteUrl = "https://wwwdev.fieldlinguist.com:3182";
+* authUrl = "https://authdev.fieldlinguist.com:3183";
+* audioUrl = "https://audiodev.fieldlinguist.com:3184";
+* lexiconUrl = "https://lexicondev.fieldlinguist.com:3185";
+* corpusUrl = "https://corpusdev.fieldlinguist.com:3186";
+* activityUrl = "https://activitydev.fieldlinguist.com:3187";
+* widgetUrl = "https://widgetdev.fieldlinguist.com:3188";
 
 -- deleted  old instructions --
