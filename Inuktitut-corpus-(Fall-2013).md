@@ -105,14 +105,18 @@ Allomorphy
    
 
 
+##  annotate a selection of the corpus
 
+we are crowd-sourcing 5 people to annotate 5 sentences each using lingsync and the Spalding dictionary
+(25 sentences is approximately enough for the app to start segmenting by itself. We are feeding the sentences to the app as training material to make the app learn how to segment automatically. This is called boot-strapping.)
+
+http://www.inuktitutcomputing.ca/Spalding/index.php?lang=en#suginngilaa (Spalding)
 
 ## search the corpus for grammatical phenomena
 
 using lingsync online, we searched for ergative morphemes to identify data containing ergativity etc.
 
 ## identify the data to be tagged (Richard)
-##  annotate a selection of the corpus
 ##  use selected data to elicit more relevant data
 ##  annotate relevant data
 ##  and repeat all of the above ...
