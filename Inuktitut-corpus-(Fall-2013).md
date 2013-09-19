@@ -47,7 +47,7 @@ Negation
   * why: negation can be used to investigate scope, and effects of upward and downward entailing contexts. useful for both theoretical linguistics, and sentiment analysis in NLP
 
 Light Verbs
-* create a script which can generate a list of data which has negation.
+* create a script which can generate a list of data which has light verbs.
   * input: light verb morphemes
   * output: a data list of examples with light verbs (?) and a count of the occurrences of each morpheme?
   * why: light verbs are common in languages where nouns and adjectives can be used as verbs. they are a way also for borrowed words (from the dominiate langauge such as spanish or english) can be incorporated into a vocabulary by bilinguals to expand their vocabulary and permit them to speak in their language in more contexts. 
