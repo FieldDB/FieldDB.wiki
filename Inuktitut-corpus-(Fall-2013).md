@@ -24,7 +24,7 @@ there are a few existing corpora for inuktitut. The hansard corpus, which is par
 
 we selected the Bible as it was by far the largest corpus and contained many parables, rich in the grammatical phenomena we are investigating (Henderson 2013).
 
-## identify grammatical phenomena (scope, ergativity)
+## identify grammatical phenomena (scope, ergativity etc.)
 
 before building a corpus, it is important to understand what sort of corpus will provide what sort of grammatical phenomena. 
 
@@ -54,7 +54,7 @@ Light Verbs
 
 Pro-drop
 * write a script which can generate a list of data which has prodrop.
-  * input: a list of pronouns, or morphemes or other indicators which an NP is present 
+  * input: a list of pronouns, or morphemes or other indicators of an NP being present 
   * process: identify clauses (very hard) which lack any of the above list
   * output: a data list of examples
   * why: pro-drop is a classical aspect of many early linguistics papers. 
