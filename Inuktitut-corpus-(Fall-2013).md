@@ -101,7 +101,7 @@ Allomorphy
 * write a script which attempts to reverse allomorphy
  * input: the corpus
  * process: gather a frequency count of phonotactic combinations (trigrams), then as a human look at them to identify where there is too much systematicity to be purely lexical (ie, some sort of phonological or morphophonological process is going on)
- * why: without this, it will be almost impossible to find morphmemes in inuktitut. the writing system is surface level, so the only way to automatically segment words into morphemes is ot have some sort of pre-processor which can suggest that there is a boundary there, using phonotactics..  
+ * why: without this, it will be almost impossible to find morphmemes in inuktitut. the writing system is surface level, so the only way to automatically segment words into morphemes is to have some sort of pre-processor which can suggest that there is a boundary there, using phonotactics.  
    
 
 
