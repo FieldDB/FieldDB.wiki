@@ -42,8 +42,9 @@ Antipassive:
          
 
 look at verbs: 
-kill = Inuarpaa (he killed him)/tuqu (death): tuquppaa & tuqutippaa (trans.) - he kills it or makes it die stab, 
-eat, burn, speak to 
+kill = Inuarpaa (he killed him)/tuqu (death): tuquppaa & tuqutippaa (trans.) - he kills it or makes it die 
+
+stab, eat, burn, speak to 
 
 look of antipassive si (NOT sima, but look for sima)
 
