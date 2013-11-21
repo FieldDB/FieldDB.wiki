@@ -40,8 +40,9 @@ Below are text instructions for how to set up all the webservices. They are ofte
 
 * websiteUrl = "https://wwwdev.fieldlinguist.com:3182";
 * authUrl = "https://authdev.fieldlinguist.com:3183";
-* audioUrl = "https://audiodev.fieldlinguist.com:3184";
+* audioUrl = "https://speechdev.fieldlinguist.com:3184";
 * lexiconUrl = "https://lexicondev.fieldlinguist.com:3185";
+* searchUrl = "https://searchdev.fieldlinguist.com:3185";
 * corpusUrl = "https://corpusdev.fieldlinguist.com:3186";
 * activityUrl = "https://activitydev.fieldlinguist.com:3187";
 * widgetUrl = "https://widgetdev.fieldlinguist.com:3188";
