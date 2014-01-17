@@ -2,7 +2,7 @@ January 16 2014
 
 ### Details:
 
-The way that data is stored offline in Chrome changed significantly in December 2012 because of an update by Google (version 24). What this means for us is that we have to find a new way to support offline data storage in LingSync, which is something we're working on. But in the meantime we need to make sure that any data that you've already entered offline is synced with our online servers so that you don't lose it in a future Chrome update. 
+The way that data is stored offline in Chrome changed significantly in December 2012 because of an update by Google (Chrome version 24). What this means for us is that we have to find a new way to support offline data storage in LingSync, which is something we're working on. But in the meantime we need to make sure that any data that you've already entered offline is synced with our online servers so that you don't lose it in a future Chrome update. 
 
 We can't predict when a future Chrome update may completely change how offline data is stored and make it impossible to access data stored offline the old way. However, our best estimate is that this will probably happen in the next few months, so we want to make sure that you have the chance to sync and keep your data. New versions of the app sync your data automatically and do not have a sync button, so this should not be a problem in future; however, if you've been sent a link to this page by us, it means that our records show you as using an old version of the app, and therefore you need to sync. 
 
