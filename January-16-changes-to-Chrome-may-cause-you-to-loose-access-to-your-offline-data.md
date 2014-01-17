@@ -19,7 +19,7 @@ Here is a [video](http://www.youtube.com/watch?v=NlHMq6CQ1hw&feature=share&list=
 For how to reset your password see the [tutorials playlist](http://www.youtube.com/playlist?list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT).
 
 
-References:
+### References:
 
 * [Chrome store press release: Nov 2012](http://blog.chromium.org/2012/11/restricting-extension-apis-in-legacy.html)
 * [Chrome store release support thread Jan 2013] (https://github.com/OpenSourceFieldlinguistics/FieldDB/issues/828)
