@@ -11,5 +11,4 @@ Here is a [video](http://www.youtube.com/watch?v=NlHMq6CQ1hw&feature=share&list=
 
 
 
-For how to reset your password see the tutorials playlist:
-http://www.youtube.com/playlist?list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT
+For how to reset your password see the [tutorials playlist](http://www.youtube.com/playlist?list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT).
