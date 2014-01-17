@@ -6,9 +6,9 @@ Chrome 24 changed significantly in December 2012 and every month that passes, th
 
 
 ### Instructions: 
-Here is a video showing you how to ensure your data is backed up before you begin using the [online lingsync app](http://app.lingsync.org):
+Here is a [video](http://www.youtube.com/watch?v=NlHMq6CQ1hw&feature=share&list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT&index=2
+) showing you how to ensure your data is backed up before you begin using the [online lingsync app](http://app.lingsync.org):
 
-http://www.youtube.com/watch?v=NlHMq6CQ1hw&feature=share&list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT&index=2
 
 
 For how to reset your password see the tutorials playlist:
