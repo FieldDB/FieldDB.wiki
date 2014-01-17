@@ -1,3 +1,5 @@
+January 16 2014
+
 ### Details:
 
 Chrome 24 changed significantly in December 2012 and every month that passes, there is a chance you wont have access to your data, since by default, your data is 100% offline. We know some of you are out in the field right now and cant use the online app, the offline app will continue to function but we don't know for how long. Please feel free to contact us for individual help if you need to stay offline, we can help you set up your own offline database on your computer.
