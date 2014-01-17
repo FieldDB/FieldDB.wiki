@@ -17,3 +17,10 @@ Here is a [video](http://www.youtube.com/watch?v=NlHMq6CQ1hw&feature=share&list=
 ) showing you how to ensure your data is backed up before you begin using the [online lingsync app](http://app.lingsync.org).
 
 For how to reset your password see the [tutorials playlist](http://www.youtube.com/playlist?list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT).
+
+
+References:
+
+* [Chrome store press release: Nov 2012](http://blog.chromium.org/2012/11/restricting-extension-apis-in-legacy.html)
+* [Chrome store release support thread Jan 2013] (https://github.com/OpenSourceFieldlinguistics/FieldDB/issues/828)
+* [Chrome store release support thread Jan 2014] (https://github.com/OpenSourceFieldlinguistics/FieldDB/issues/1254)
