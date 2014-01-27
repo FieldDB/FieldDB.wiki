@@ -6,17 +6,14 @@ The way that data is stored offline in Chrome Apps changed significantly in Dece
 
 We can't predict when a future Chrome update may completely change how offline data is stored and make it impossible to access data stored offline the old way. However, our best estimate is that this will probably happen in the next few months, so we want to make sure that you have the chance to sync and keep your data. New versions of the app (since February 2013) sync your data automatically and do not have a sync button, so this will not be a problem in future; however, if you've been sent a link to this page by us, it means that our records show you have registered for an old offline version of the app, and therefore you may need to sync. 
 
-Fortunately, it is really easy to make sure that you still have access to your current data: all you need to do is go into LingSync and click "sync" while you're connected to the internet (video instructions [here](http://www.youtube.com/watch?v=NlHMq6CQ1hw&feature=share&list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT&index=2)).
+Fortunately, it is really easy to make sure that you still have access to your current data: all you need to do is go into LingSync and it will back up your data for you.
 
-For the moment, the easiest way to make sure that all your data is always synced is to use the new online version of the app, available to new and old users at http://app.lingsync.org. You can use the same username and password, and your data and corpora will be there once you've synced them from offline. 
+For the moment, the easiest way to make sure that all your data is always synced, is to use the new online version of the app, available to new and old users at http://app.lingsync.org. You can use the same username and password, and your data and corpora will be there once you've synced them from offline. 
 
 We know some of you are out in the field right now and can't use the online app, so the offline app will continue to function as long as possible, but we don't know for how long. Please feel free to contact us at support@lingsync.org for individual help if you need to stay offline, so we can help you set up your own offline database on your computer.
 
-### Instructions: 
-Here is a [video](http://www.youtube.com/watch?v=NlHMq6CQ1hw&feature=share&list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT&index=2
-) showing you how to ensure your data is backed up before you begin using the [online lingsync app](http://app.lingsync.org).
 
-For how to reset your password see the [tutorials playlist](http://www.youtube.com/playlist?list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT).
+For how to reset your password see the [tutorials playlist](http://www.youtube.com/playlist?list=PLUrH6CNxFDrMtraL8hTLbLsQwdw1117FT), or try to log in more than five times and the app will send you a temporary password with instructions.
 
 
 ### References:
