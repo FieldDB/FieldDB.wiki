@@ -13,3 +13,5 @@ The software design is documented on the fly and across time in our [Issue Track
 * [Module Docs](http://builder.ilanguage.ca/job/FieldDB/ws/javadoc/index.html)
 
 * [Specifications written as Jasmine Tests](https://github.com/OpenSourceFieldlinguistics/FieldDB/tree/master/tests)
+
+* [Formal Documentation](https://github.com/OpenSourceFieldlinguistics/FieldDB/blob/master/docs/SoftwareDesignDocument.pdf?raw=true)
