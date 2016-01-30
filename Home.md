@@ -31,7 +31,7 @@ To find out more about the features and to install it, visit its website at [htt
 # Team
 
 * [M.E. Cathcart](http://udel.edu/~mdotedot/) (U Delaware)
-* [Gina Cook](http://gina.ilanguage.ca/) (iLanguage Lab Ltd)
+* [Gina Chiodo](http://gina.ilanguage.ca/) (Shutterstock)
 * [Theresa Deering](http://trisapeace.angelfire.com/) (iLanguage Lab Ltd)
 * [Yuliya Manyakina](http://egg.auf.net/people/manyakinayuliya/) (Stony Brook)
 * [Elise McClay](https://github.com/Kedersha) (McGill)
